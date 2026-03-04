@@ -1,0 +1,91 @@
+@import "@fontsource/nunito/400.css";
+@import "@fontsource/nunito/600.css";
+@import "@fontsource/nunito/700.css";
+@import "@fontsource/nunito/800.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/dm-mono/400.css";
+@import "@fontsource/dm-mono/500.css";
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-heading: "Nunito", system-ui, sans-serif;
+  --font-mono: "DM Mono", monospace;
+
+  --color-meadow-50: #f0faf0;
+  --color-meadow-100: #dcf4dc;
+  --color-meadow-200: #b8e8b9;
+  --color-meadow-300: #87d189;
+  --color-meadow-400: #57b85a;
+  --color-meadow-500: #3d9b40;
+  --color-meadow-600: #2e7d31;
+  --color-meadow-700: #1b5e20;
+
+  --color-harvest-50: #fff8e7;
+  --color-harvest-100: #ffecb3;
+  --color-harvest-200: #ffd54f;
+  --color-harvest-300: #ffca28;
+  --color-harvest-400: #f5a623;
+  --color-harvest-500: #e08e0b;
+
+  --color-soil-50: #fdf5ef;
+  --color-soil-100: #f5e0cc;
+  --color-soil-200: #e8c4a0;
+  --color-soil-300: #d4a474;
+  --color-soil-400: #c4956a;
+  --color-soil-500: #8b6347;
+  --color-soil-600: #6d4c37;
+  --color-soil-700: #4e3728;
+  --color-soil-800: #3e2723;
+
+  --color-sky-100: #d6eef8;
+  --color-sky-200: #a8d8ea;
+  --color-sky-300: #81c7e0;
+
+  --color-parchment: #fff8e7;
+  --color-cream: #fffcf0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #fff8e7;
+  color: #3e2723;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Nunito", system-ui, sans-serif;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f5e0cc; }
+::-webkit-scrollbar-thumb { background: #c4956a; border-radius: 3px; }
+
+@keyframes float-up {
+  0% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-40px); }
+}
+.float-reward {
+  animation: float-up 1.2s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+.shimmer-bg {
+  background: linear-gradient(90deg, #ffd54f 25%, #ffecb3 50%, #ffd54f 75%);
+  background-size: 200% auto;
+  animation: shimmer 2s linear infinite;
+}

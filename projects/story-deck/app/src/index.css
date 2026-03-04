@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Lato", system-ui, sans-serif;
+  --font-story: "Merriweather", Georgia, serif;
+
+  /* Story Amber — primary CTA and accent */
+  --color-amber-story: #d97706;
+  --color-amber-deep: #92400e;
+  --color-amber-light: #fde68a;
+  --color-amber-muted: #fef3c7;
+
+  /* Backgrounds */
+  --color-parchment: #fdf6e3;
+  --color-cream: #faf0d0;
+  --color-aged: #e8d5b7;
+
+  /* Text */
+  --color-inkwell: #1c1008;
+  --color-sepia: #6b4226;
+  --color-sepia-light: #9c6b4f;
+
+  /* Accents */
+  --color-forest: #2d6a4f;
+  --color-forest-light: #52b788;
+  --color-adventure: #1e3a5f;
+  --color-adventure-light: #3d6fa3;
+  --color-rose: #c2185b;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgb(28 16 8 / 0.08), 0 1px 2px rgb(28 16 8 / 0.06);
+  --shadow-elevated: 0 8px 24px rgb(28 16 8 / 0.12), 0 2px 8px rgb(28 16 8 / 0.08);
+}
+
+/* Global base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #fdf6e3;
+  color: #1c1008;
+  font-family: "Lato", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+/* Display headings use Playfair Display */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Story text uses Merriweather */
+.story-text {
+  font-family: "Merriweather", Georgia, serif;
+  line-height: 1.8;
+  font-size: 1.125rem;
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid #d97706;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #faf0d0; }
+::-webkit-scrollbar-thumb { background: #e8d5b7; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #9c6b4f; }

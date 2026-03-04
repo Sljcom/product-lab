@@ -1,0 +1,16 @@
+{
+  "name": "SkillSprint",
+  "short_name": "SkillSprint",
+  "description": "Learn life skills in 5 minutes a day",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "theme_color": "#4F46E5",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

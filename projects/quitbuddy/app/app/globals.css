@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* QuitBuddy Brand Colors */
+  --color-sage: #4A7C59;
+  --color-sage-light: #5E9970;
+  --color-sage-dark: #3A6347;
+  --color-sand: #FAF7F2;
+  --color-charcoal: #2D3142;
+  --color-stone: #7A7F88;
+  --color-blush: #E8766A;
+  --color-blush-dark: #D45F53;
+  --color-golden: #F5C842;
+  --color-mist: #6B9FCC;
+  --color-lavender: #9B89C4;
+
+  /* Semantic tokens */
+  --color-background: #FAF7F2;
+  --color-surface: #FFFFFF;
+  --color-text: #2D3142;
+  --color-text-muted: #7A7F88;
+  --color-border: #E8E4DE;
+  --color-border-light: #F0EDE8;
+
+  /* Fonts */
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #FAF7F2;
+  color: #2D3142;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Focus rings */
+:focus-visible {
+  outline: 2px solid #4A7C59;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Headings use Fraunces */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', Georgia, serif;
+  line-height: 1.2;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #D0CCC6;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7A7F88;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

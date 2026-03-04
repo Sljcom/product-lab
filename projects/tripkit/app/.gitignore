@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+.env
+.env.local
+.env.production
+.env*.local
+*.pem
+*.key
+*.tsbuildinfo
+*.log
+.DS_Store

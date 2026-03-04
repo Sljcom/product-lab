@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-heading: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-mono: var(--font-dm-mono), "Courier New", monospace;
+
+  /* Brand Colors — PrintParty */
+  --color-brand-coral: #F4623A;
+  --color-brand-coral-dark: #E0522A;
+  --color-brand-ivory: #FEFAF5;
+  --color-brand-charcoal: #1C1917;
+  --color-brand-pink: #F9A8C9;
+  --color-brand-sage: #7CAE8F;
+  --color-brand-yellow: #FCD34D;
+  --color-brand-blue: #93C5FD;
+  --color-brand-peach: #FDE8D8;
+}
+
+/* Base styles */
+body {
+  background-color: #FEFAF5;
+  color: #1C1917;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Focus ring using brand coral */
+*:focus-visible {
+  outline: 2px solid #F4623A;
+  outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+  body {
+    background: white !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* Fonts */
+@import "@fontsource/space-grotesk/400.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/600.css";
+@import "@fontsource/space-grotesk/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/lora/400.css";
+@import "@fontsource/lora/400-italic.css";
+
+/* TypeRace.club Design System */
+@theme {
+  /* Typography */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-race: "Lora", Georgia, serif;
+
+  /* Color Palette — Dark Mode First */
+  --color-ink: #0D0F14;
+  --color-slate-deep: #151820;
+  --color-slate: #1D2030;
+  --color-mist: #2A2E42;
+  --color-cloud: #E8EAF0;
+  --color-fog: #7A8099;
+
+  /* Brand */
+  --color-race-gold: #F5C842;
+  --color-race-gold-bright: #FFD84D;
+
+  /* Semantic */
+  --color-mint: #4ADE80;
+  --color-ember: #F87171;
+  --color-violet: #A78BFA;
+
+  /* Category Colors */
+  --color-cat-movie: #22D3EE;
+  --color-cat-lit: #F59E0B;
+  --color-cat-phil: #8B5CF6;
+  --color-cat-general: #64748B;
+  --color-cat-dev: #4ADE80;
+
+  /* Borders & Shadows */
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-cloud);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-slate-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-mist);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-fog);
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--color-race-gold);
+  outline-offset: 2px;
+}
+
+/* Race text cursor blink */
+@keyframes cursor-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.cursor-blink {
+  animation: cursor-blink 0.8s step-end infinite;
+}

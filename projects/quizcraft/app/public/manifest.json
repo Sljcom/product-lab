@@ -1,0 +1,19 @@
+{
+  "name": "QuizCraft",
+  "short_name": "QuizCraft",
+  "description": "Live multiplayer trivia game creator — AI-powered quiz generation, no app required for players",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["games", "education", "entertainment"]
+}

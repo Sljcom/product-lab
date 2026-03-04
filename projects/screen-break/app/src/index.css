@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-heading: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --color-bg: #fafbf9;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f0f4ee;
+  --color-primary: #3d7a5f;
+  --color-primary-hover: #2e6349;
+  --color-secondary: #e07a5f;
+  --color-accent: #5b8db8;
+  --color-text: #1f2937;
+  --color-text-secondary: #6b7280;
+  --color-text-muted: #9ca3af;
+  --color-border: #e2e8e4;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+
+  --color-cat-work: #3d7a5f;
+  --color-cat-social: #8b5cf6;
+  --color-cat-entertainment: #e07a5f;
+  --color-cat-news: #f59e0b;
+  --color-cat-shopping: #ec4899;
+  --color-cat-other: #6b7280;
+}
+
+.dark {
+  --color-bg: #0f1613;
+  --color-surface: #1a2420;
+  --color-surface-hover: #243530;
+  --color-primary: #4ade80;
+  --color-primary-hover: #22c55e;
+  --color-secondary: #f4a98a;
+  --color-accent: #7dc4e4;
+  --color-text: #f0f2ee;
+  --color-text-secondary: #94a3a0;
+  --color-text-muted: #6b7f79;
+  --color-border: #2d3d37;
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+
+  --color-cat-work: #4ade80;
+  --color-cat-social: #a78bfa;
+  --color-cat-entertainment: #f4a98a;
+  --color-cat-news: #fbbf24;
+  --color-cat-shopping: #f472b6;
+  --color-cat-other: #94a3a0;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

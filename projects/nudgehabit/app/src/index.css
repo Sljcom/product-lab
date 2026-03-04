@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-garden-green: #10B981;
+  --color-garden-soil: #92400E;
+  --color-garden-sky: #DBEAFE;
+  --color-nudge-primary: #3B82F6;
+  --color-nudge-success: #10B981;
+  --color-nudge-warning: #F59E0B;
+  --color-nudge-error: #EF4444;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

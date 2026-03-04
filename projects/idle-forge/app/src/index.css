@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@import "@fontsource/cinzel/400.css";
+@import "@fontsource/cinzel/600.css";
+@import "@fontsource/cinzel/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-heading: "Cinzel", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Primary */
+  --color-ember: #E8742A;
+  --color-ember-light: #F09050;
+  --color-ember-dark: #C45E1A;
+  --color-forge-red: #C4301C;
+  --color-molten: #F5B041;
+  --color-molten-light: #F8C96D;
+
+  /* Backgrounds / Surfaces */
+  --color-anvil: #1E1E2E;
+  --color-steel: #2D2D42;
+  --color-ash: #3D3D56;
+  --color-shadow: #12121E;
+
+  /* Accents */
+  --color-copper-green: #2ECC71;
+  --color-mithril: #3498DB;
+  --color-amethyst: #9B59B6;
+
+  /* Text */
+  --color-parchment: #F2E8D5;
+  --color-smoke: #A0A0B8;
+  --color-iron: #8B8FA3;
+}
+
+html {
+  background-color: var(--color-shadow);
+  color: var(--color-parchment);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-shadow);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-ash);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-iron);
+}

@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Fonts */
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+
+  /* Brand Colors — Indigo-based palette */
+  --color-brand-50: #EEF2FF;
+  --color-brand-100: #E0E7FF;
+  --color-brand-200: #C7D2FE;
+  --color-brand-300: #A5B4FC;
+  --color-brand-400: #818CF8;
+  --color-brand-500: #6366F1;
+  --color-brand-600: #4F46E5;
+  --color-brand-700: #4338CA;
+  --color-brand-800: #3730A3;
+  --color-brand-900: #312E81;
+
+  /* Accent — Emerald for success/new */
+  --color-accent-50: #ECFDF5;
+  --color-accent-100: #D1FAE5;
+  --color-accent-400: #34D399;
+  --color-accent-500: #10B981;
+  --color-accent-600: #059669;
+  --color-accent-800: #065F46;
+  --color-accent-900: #064E3B;
+
+  /* Warn — Amber for breaking changes */
+  --color-warn-50: #FFFBEB;
+  --color-warn-100: #FEF3C7;
+  --color-warn-400: #FBBF24;
+  --color-warn-500: #F59E0B;
+  --color-warn-800: #92400E;
+
+  /* Danger — Rose for errors/removed */
+  --color-danger-50: #FFF1F2;
+  --color-danger-100: #FFE4E6;
+  --color-danger-400: #FB7185;
+  --color-danger-500: #F43F5E;
+  --color-danger-600: #E11D48;
+  --color-danger-800: #9F1239;
+
+  /* Surface / Background */
+  --color-surface-50: #FAFBFC;
+  --color-surface-100: #F8FAFC;
+  --color-surface-200: #F1F5F9;
+  --color-surface-700: #334155;
+  --color-surface-800: #1E293B;
+  --color-surface-900: #0F172A;
+  --color-surface-950: #020617;
+
+  /* Slate for text/borders */
+  --color-slate-50: #F8FAFC;
+  --color-slate-100: #F1F5F9;
+  --color-slate-200: #E2E8F0;
+  --color-slate-300: #CBD5E1;
+  --color-slate-400: #94A3B8;
+  --color-slate-500: #64748B;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1E293B;
+  --color-slate-900: #0F172A;
+
+  /* Fix category — Blue */
+  --color-fix-100: #DBEAFE;
+  --color-fix-500: #3B82F6;
+  --color-fix-800: #1E40AF;
+
+  /* Improve category — Violet */
+  --color-improve-100: #EDE9FE;
+  --color-improve-500: #8B5CF6;
+  --color-improve-800: #5B21B6;
+
+  /* Security category — Orange */
+  --color-security-100: #FFEDD5;
+  --color-security-500: #F97316;
+  --color-security-800: #9A3412;
+
+  /* Spacing */
+  --spacing-18: 4.5rem;
+  --spacing-22: 5.5rem;
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+}
+
+/* Light mode defaults */
+:root {
+  --bg-page: var(--color-surface-50);
+  --bg-card: #ffffff;
+  --border-default: var(--color-slate-200);
+  --text-primary: var(--color-slate-900);
+  --text-secondary: var(--color-slate-500);
+  --text-muted: var(--color-slate-400);
+}
+
+/* Dark mode */
+.dark {
+  --bg-page: var(--color-surface-900);
+  --bg-card: var(--color-surface-800);
+  --border-default: var(--color-slate-700);
+  --text-primary: var(--color-slate-50);
+  --text-secondary: var(--color-slate-400);
+  --text-muted: var(--color-slate-500);
+}
+
+body {
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: var(--color-brand-200);
+  color: var(--color-brand-900);
+}
+
+.dark ::selection {
+  background: var(--color-brand-800);
+  color: var(--color-brand-100);
+}

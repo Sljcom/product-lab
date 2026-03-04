@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#3d9b40"/>
+  <!-- Wheat grain -->
+  <ellipse cx="16" cy="8" rx="4" ry="5" fill="#fdd835"/>
+  <ellipse cx="11" cy="11" rx="3" ry="4" fill="#fdd835" transform="rotate(-20 11 11)"/>
+  <ellipse cx="21" cy="11" rx="3" ry="4" fill="#fdd835" transform="rotate(20 21 11)"/>
+  <!-- Stem -->
+  <line x1="16" y1="8" x2="16" y2="28" stroke="#8b6347" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

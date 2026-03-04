@@ -1,0 +1,41 @@
+@import '@fontsource/space-grotesk/400.css';
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/600.css';
+@import '@fontsource/space-grotesk/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import "tailwindcss";
+
+@theme {
+  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  --color-pb-bg: #0F0E11;
+  --color-pb-surface: #1C1A22;
+  --color-pb-border: #2D2B36;
+  --color-pb-muted: #6B6680;
+  --color-pb-body: #C4BDD4;
+  --color-pb-heading: #F0EBF8;
+  --color-pb-violet: #8B5CF6;
+  --color-pb-violet-dark: #7C3AED;
+  --color-pb-violet-light: #C4B5FD;
+  --color-pb-success: #10B981;
+  --color-pb-warning: #F59E0B;
+  --color-pb-error: #EF4444;
+}
+
+body {
+  background-color: #0F0E11;
+  color: #C4BDD4;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*:focus-visible {
+  outline: 2px solid #8B5CF6;
+  outline-offset: 2px;
+}

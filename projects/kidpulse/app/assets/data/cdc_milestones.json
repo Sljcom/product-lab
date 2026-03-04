@@ -1,0 +1,202 @@
+[
+  {
+    "ageMonths": 2,
+    "milestones": [
+      {"title": "Begins to smile at people", "category": "socialEmotional"},
+      {"title": "Can briefly calm self (may bring hands to mouth)", "category": "socialEmotional"},
+      {"title": "Tries to look at parent", "category": "socialEmotional"},
+      {"title": "Coos, makes gurgling sounds", "category": "communication"},
+      {"title": "Turns head toward sounds", "category": "communication"},
+      {"title": "Pays attention to faces", "category": "cognitive"},
+      {"title": "Begins to follow things with eyes", "category": "cognitive"},
+      {"title": "Can hold head up and begins to push up when lying on tummy", "category": "motor"},
+      {"title": "Makes smoother movements with arms and legs", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 4,
+    "milestones": [
+      {"title": "Smiles spontaneously, especially at people", "category": "socialEmotional"},
+      {"title": "Likes to play with people and might cry when playing stops", "category": "socialEmotional"},
+      {"title": "Copies some movements and facial expressions", "category": "socialEmotional"},
+      {"title": "Begins to babble", "category": "communication"},
+      {"title": "Babbles with expression and copies sounds heard", "category": "communication"},
+      {"title": "Cries in different ways to show hunger, pain, or being tired", "category": "communication"},
+      {"title": "Lets you know if happy or sad", "category": "cognitive"},
+      {"title": "Responds to affection", "category": "cognitive"},
+      {"title": "Reaches for toy with one hand", "category": "cognitive"},
+      {"title": "Holds head steady, unsupported", "category": "motor"},
+      {"title": "Pushes down on legs when feet are on a hard surface", "category": "motor"},
+      {"title": "May be able to roll over from tummy to back", "category": "motor"},
+      {"title": "Brings hands to mouth", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 6,
+    "milestones": [
+      {"title": "Knows familiar faces and begins to know if someone is a stranger", "category": "socialEmotional"},
+      {"title": "Likes to play with others, especially parents", "category": "socialEmotional"},
+      {"title": "Responds to other people's emotions", "category": "socialEmotional"},
+      {"title": "Responds to sounds by making sounds", "category": "communication"},
+      {"title": "Strings vowels together when babbling", "category": "communication"},
+      {"title": "Responds to own name", "category": "communication"},
+      {"title": "Looks around at things nearby", "category": "cognitive"},
+      {"title": "Brings things to mouth", "category": "cognitive"},
+      {"title": "Shows curiosity about things and tries to get things out of reach", "category": "cognitive"},
+      {"title": "Begins to pass things from one hand to the other", "category": "cognitive"},
+      {"title": "Rolls over in both directions", "category": "motor"},
+      {"title": "Begins to sit without support", "category": "motor"},
+      {"title": "Supports weight on legs and might bounce when standing", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 9,
+    "milestones": [
+      {"title": "May be afraid of strangers", "category": "socialEmotional"},
+      {"title": "May be clingy with familiar adults", "category": "socialEmotional"},
+      {"title": "Has favorite toys", "category": "socialEmotional"},
+      {"title": "Understands 'no'", "category": "communication"},
+      {"title": "Makes a lot of different sounds like 'mamamama' and 'bababababa'", "category": "communication"},
+      {"title": "Copies sounds and gestures of others", "category": "communication"},
+      {"title": "Uses fingers to point at things", "category": "communication"},
+      {"title": "Watches the path of something as it falls", "category": "cognitive"},
+      {"title": "Looks for things hidden", "category": "cognitive"},
+      {"title": "Plays peek-a-boo", "category": "cognitive"},
+      {"title": "Stands holding on", "category": "motor"},
+      {"title": "Can get into sitting position", "category": "motor"},
+      {"title": "Sits without support", "category": "motor"},
+      {"title": "Pulls to stand", "category": "motor"},
+      {"title": "Crawls", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 12,
+    "milestones": [
+      {"title": "Is shy or nervous with strangers", "category": "socialEmotional"},
+      {"title": "Cries when mom or dad leaves", "category": "socialEmotional"},
+      {"title": "Has favorite things and people", "category": "socialEmotional"},
+      {"title": "Shows fear in some situations", "category": "socialEmotional"},
+      {"title": "Responds to simple spoken requests", "category": "communication"},
+      {"title": "Uses simple gestures like shaking head 'no' or waving 'bye-bye'", "category": "communication"},
+      {"title": "Says 'mama' and 'dada' with meaning", "category": "communication"},
+      {"title": "Tries to say words you say", "category": "communication"},
+      {"title": "Explores things in different ways (shaking, banging, throwing)", "category": "cognitive"},
+      {"title": "Finds hidden things easily", "category": "cognitive"},
+      {"title": "Looks at the right picture or thing when named", "category": "cognitive"},
+      {"title": "Copies gestures", "category": "cognitive"},
+      {"title": "Gets to a sitting position without help", "category": "motor"},
+      {"title": "Pulls up to stand, walks holding on to furniture", "category": "motor"},
+      {"title": "May take a few steps without holding on", "category": "motor"},
+      {"title": "May stand alone", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 18,
+    "milestones": [
+      {"title": "Likes to hand things to others as play", "category": "socialEmotional"},
+      {"title": "May have temper tantrums", "category": "socialEmotional"},
+      {"title": "May be afraid of strangers", "category": "socialEmotional"},
+      {"title": "Shows affection to familiar people", "category": "socialEmotional"},
+      {"title": "Says several single words", "category": "communication"},
+      {"title": "Says and shakes head 'no'", "category": "communication"},
+      {"title": "Points to show someone what they want", "category": "communication"},
+      {"title": "Knows what ordinary things are for (phone, brush, spoon)", "category": "cognitive"},
+      {"title": "Points to get attention of others", "category": "cognitive"},
+      {"title": "Shows interest in a doll or stuffed animal by pretending to feed", "category": "cognitive"},
+      {"title": "Walks alone", "category": "motor"},
+      {"title": "May walk up steps and run", "category": "motor"},
+      {"title": "Pulls toys while walking", "category": "motor"},
+      {"title": "Can help undress self", "category": "motor"},
+      {"title": "Drinks from a cup", "category": "motor"},
+      {"title": "Eats with a spoon", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 24,
+    "milestones": [
+      {"title": "Copies others, especially adults and older children", "category": "socialEmotional"},
+      {"title": "Gets excited when with other children", "category": "socialEmotional"},
+      {"title": "Shows more independence", "category": "socialEmotional"},
+      {"title": "Shows defiant behavior (doing what told not to)", "category": "socialEmotional"},
+      {"title": "Points to things or pictures when named", "category": "communication"},
+      {"title": "Knows names of familiar people and body parts", "category": "communication"},
+      {"title": "Says sentences with 2 to 4 words", "category": "communication"},
+      {"title": "Follows simple instructions", "category": "communication"},
+      {"title": "Finds things even when hidden under 2 or 3 covers", "category": "cognitive"},
+      {"title": "Begins to sort shapes and colors", "category": "cognitive"},
+      {"title": "Completes sentences and rhymes in familiar books", "category": "cognitive"},
+      {"title": "Plays simple make-believe games", "category": "cognitive"},
+      {"title": "Stands on tiptoe", "category": "motor"},
+      {"title": "Kicks a ball", "category": "motor"},
+      {"title": "Begins to run", "category": "motor"},
+      {"title": "Climbs onto and down from furniture without help", "category": "motor"},
+      {"title": "Makes or copies straight lines and circles", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 36,
+    "milestones": [
+      {"title": "Copies adults and friends", "category": "socialEmotional"},
+      {"title": "Shows affection for friends without prompting", "category": "socialEmotional"},
+      {"title": "Takes turns in games", "category": "socialEmotional"},
+      {"title": "Shows concern for a crying friend", "category": "socialEmotional"},
+      {"title": "Follows instructions with 2 or 3 steps", "category": "communication"},
+      {"title": "Can name most familiar things", "category": "communication"},
+      {"title": "Understands words like 'in,' 'on,' and 'under'", "category": "communication"},
+      {"title": "Carries on a conversation using 2 to 3 sentences", "category": "communication"},
+      {"title": "Can work toys with buttons, levers, and moving parts", "category": "cognitive"},
+      {"title": "Plays make-believe with dolls, animals, and people", "category": "cognitive"},
+      {"title": "Does puzzles with 3 or 4 pieces", "category": "cognitive"},
+      {"title": "Copies a circle with pencil or crayon", "category": "cognitive"},
+      {"title": "Turns book pages one at a time", "category": "cognitive"},
+      {"title": "Climbs well", "category": "motor"},
+      {"title": "Runs easily", "category": "motor"},
+      {"title": "Pedals a tricycle", "category": "motor"},
+      {"title": "Walks up and down stairs, one foot on each step", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 48,
+    "milestones": [
+      {"title": "Enjoys doing new things", "category": "socialEmotional"},
+      {"title": "Is more and more creative with make-believe play", "category": "socialEmotional"},
+      {"title": "Would rather play with other children than alone", "category": "socialEmotional"},
+      {"title": "Cooperates with other children", "category": "socialEmotional"},
+      {"title": "Knows some basic rules of grammar (uses 'he' and 'she')", "category": "communication"},
+      {"title": "Sings a song or says a poem from memory", "category": "communication"},
+      {"title": "Tells stories", "category": "communication"},
+      {"title": "Can say first and last name", "category": "communication"},
+      {"title": "Names some colors and numbers", "category": "cognitive"},
+      {"title": "Understands the idea of counting", "category": "cognitive"},
+      {"title": "Begins to understand time", "category": "cognitive"},
+      {"title": "Remembers parts of a story", "category": "cognitive"},
+      {"title": "Understands 'same' and 'different'", "category": "cognitive"},
+      {"title": "Hops and stands on one foot up to 2 seconds", "category": "motor"},
+      {"title": "Catches a bounced ball most of the time", "category": "motor"},
+      {"title": "Pours, cuts with supervision, and mashes own food", "category": "motor"}
+    ]
+  },
+  {
+    "ageMonths": 60,
+    "milestones": [
+      {"title": "Wants to please friends", "category": "socialEmotional"},
+      {"title": "Wants to be like friends", "category": "socialEmotional"},
+      {"title": "More likely to agree with rules", "category": "socialEmotional"},
+      {"title": "Likes to sing, dance, and act", "category": "socialEmotional"},
+      {"title": "Speaks very clearly", "category": "communication"},
+      {"title": "Tells a simple story using full sentences", "category": "communication"},
+      {"title": "Uses future tense", "category": "communication"},
+      {"title": "Says name and address", "category": "communication"},
+      {"title": "Counts 10 or more things", "category": "cognitive"},
+      {"title": "Can draw a person with at least 6 body parts", "category": "cognitive"},
+      {"title": "Can print some letters or numbers", "category": "cognitive"},
+      {"title": "Copies a triangle and other geometric shapes", "category": "cognitive"},
+      {"title": "Knows about things used every day, like money and food", "category": "cognitive"},
+      {"title": "Stands on one foot for 10 seconds or longer", "category": "motor"},
+      {"title": "Hops; may be able to skip", "category": "motor"},
+      {"title": "Can do a somersault", "category": "motor"},
+      {"title": "Uses a fork and spoon and sometimes a table knife", "category": "motor"},
+      {"title": "Can use the toilet on own", "category": "motor"}
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Fonts */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+
+  /* Brand Colors — Radar Blue */
+  --color-radar-50: #EFF6FF;
+  --color-radar-100: #DBEAFE;
+  --color-radar-200: #BFDBFE;
+  --color-radar-300: #93C5FD;
+  --color-radar-400: #60A5FA;
+  --color-radar-500: #3B82F6;
+  --color-radar-600: #2563EB;
+  --color-radar-700: #1D4ED8;
+  --color-radar-800: #1E40AF;
+  --color-radar-900: #1E3A8A;
+
+  /* Grade Colors */
+  --color-grade-a: #10B981;
+  --color-grade-b: #06B6D4;
+  --color-grade-c: #F59E0B;
+  --color-grade-d: #F97316;
+  --color-grade-f: #EF4444;
+
+  /* Dark Mode Neutrals */
+  --color-surface-bg: #0A0E1A;
+  --color-surface-card: #111827;
+  --color-surface-elevated: #1F2937;
+  --color-surface-border: #374151;
+  --color-surface-border-subtle: #1F2937;
+
+  /* Text Colors */
+  --color-text-primary: #F9FAFB;
+  --color-text-secondary: #9CA3AF;
+  --color-text-muted: #6B7280;
+
+  /* Severity */
+  --color-severity-critical: #EF4444;
+  --color-severity-high: #F97316;
+  --color-severity-medium: #F59E0B;
+  --color-severity-low: #06B6D4;
+}
+
+:root {
+  --background: #0A0E1A;
+  --foreground: #F9FAFB;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Score display typography */
+.score-display {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.grade-display {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Animated radar sweep */
+@keyframes radar-sweep {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-radar-sweep {
+  animation: radar-sweep 2s linear infinite;
+}
+
+/* Score ring animation */
+@keyframes draw-ring {
+  from { stroke-dashoffset: var(--ring-circumference); }
+  to { stroke-dashoffset: var(--ring-offset); }
+}
+
+.animate-draw-ring {
+  animation: draw-ring 800ms ease-out forwards;
+}
+
+/* Pulse for critical badges */
+@keyframes severity-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-severity-pulse {
+  animation: severity-pulse 2s ease-in-out infinite;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-radar-sweep,
+  .animate-draw-ring,
+  .animate-severity-pulse {
+    animation: none;
+  }
+}

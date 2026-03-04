@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  /* PaletteSnap Brand Colors */
+  --color-plum-50: #f0edf9;
+  --color-plum-100: #d9d0f0;
+  --color-plum-200: #b8a8e0;
+  --color-plum-300: #9780d0;
+  --color-plum-400: #7660c0;
+  --color-plum-500: #5b3fb5;
+  --color-plum-600: #4a2fa3;
+  --color-plum-700: #3a2390;
+  --color-plum-800: #2d1b69;
+  --color-plum-900: #1e1147;
+
+  --color-coral-400: #f07b65;
+  --color-coral-500: #f06449;
+  --color-coral-600: #d94f35;
+
+  --color-golden-400: #f7d460;
+  --color-golden-500: #f5c842;
+  --color-golden-600: #d9ae2a;
+
+  --color-canvas: #faf8f5;
+  --color-obsidian: #1a1a2e;
+  --color-ash: #6b6b6b;
+  --color-fog: #e8e4df;
+
+  /* Typography */
+  --font-serif: "DM Serif Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+}
+
+/* Base resets */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #faf8f5;
+  color: #1a1a2e;
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.625;
+  min-height: 100vh;
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid #5b3fb5;
+  outline-offset: 2px;
+}
+
+/* Remove default link styles */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-social: #ef4444;
+  --color-news: #f59e0b;
+  --color-entertainment: #8b5cf6;
+  --color-work: #3b82f6;
+  --color-learning: #10b981;
+  --color-shopping: #ec4899;
+  --color-other: #6b7280;
+}

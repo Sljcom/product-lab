@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "classic-spaghetti-aglio-olio",
+    "title": "Spaghetti Aglio e Olio",
+    "description": "A simple yet flavorful Italian pasta with garlic, olive oil, and red pepper flakes.",
+    "ingredients": [
+      { "name": "spaghetti", "displayText": "400g spaghetti", "isOptional": false },
+      { "name": "garlic", "displayText": "6 cloves garlic, thinly sliced", "isOptional": false },
+      { "name": "olive oil", "displayText": "1/3 cup extra virgin olive oil", "isOptional": false },
+      { "name": "red pepper flakes", "displayText": "1/2 tsp red pepper flakes", "isOptional": false },
+      { "name": "parsley", "displayText": "1/4 cup fresh parsley, chopped", "isOptional": false },
+      { "name": "salt", "displayText": "Salt to taste", "isOptional": false },
+      { "name": "parmesan cheese", "displayText": "Grated Parmesan for serving", "isOptional": true }
+    ],
+    "steps": [
+      "Bring a large pot of salted water to a boil and cook spaghetti according to package directions until al dente. Reserve 1 cup of pasta water before draining.",
+      "While pasta cooks, heat olive oil in a large skillet over medium-low heat. Add sliced garlic and red pepper flakes, cooking gently for 2-3 minutes until garlic is golden but not burnt.",
+      "Add the drained spaghetti to the skillet and toss to coat with the garlic oil. Add pasta water a few tablespoons at a time to create a light sauce that clings to the pasta.",
+      "Remove from heat, toss in chopped parsley, and season with salt.",
+      "Serve immediately with grated Parmesan on top if desired."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 5,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "italian",
+    "dietaryTags": ["vegetarian"]
+  },
+  {
+    "id": "chicken-tikka-masala",
+    "title": "Chicken Tikka Masala",
+    "description": "Tender chicken pieces in a rich, creamy tomato-spiced sauce served over rice.",
+    "ingredients": [
+      { "name": "chicken breast", "displayText": "500g chicken breast, cut into bite-sized pieces", "isOptional": false },
+      { "name": "yogurt", "displayText": "1/2 cup plain yogurt", "isOptional": false },
+      { "name": "onion", "displayText": "1 large onion, finely diced", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tbsp fresh ginger, grated", "isOptional": false },
+      { "name": "canned tomatoes", "displayText": "1 can (400g) crushed tomatoes", "isOptional": false },
+      { "name": "heavy cream", "displayText": "1/2 cup heavy cream", "isOptional": false },
+      { "name": "garam masala", "displayText": "2 tsp garam masala", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "2 tbsp vegetable oil", "isOptional": false }
+    ],
+    "steps": [
+      "Marinate chicken in yogurt, 1 tsp garam masala, and a pinch of salt for at least 30 minutes (or overnight in the fridge).",
+      "Heat 1 tbsp oil in a large skillet over medium-high heat. Cook the marinated chicken pieces until browned on all sides, about 5-6 minutes. Remove and set aside.",
+      "In the same skillet, add remaining oil. Saute onion until soft and golden, about 5 minutes. Add garlic and ginger, cook for 1 minute.",
+      "Add cumin and remaining garam masala, stir for 30 seconds until fragrant. Pour in crushed tomatoes and simmer for 10 minutes, stirring occasionally.",
+      "Stir in heavy cream and return the chicken to the sauce. Simmer on low for 10-15 minutes until chicken is cooked through and sauce has thickened.",
+      "Season with salt to taste and serve over basmati rice."
+    ],
+    "cookTimeMinutes": 40,
+    "prepTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "indian",
+    "dietaryTags": ["glutenFree"]
+  },
+  {
+    "id": "classic-beef-tacos",
+    "title": "Classic Beef Tacos",
+    "description": "Seasoned ground beef in warm tortillas with fresh toppings.",
+    "ingredients": [
+      { "name": "ground beef", "displayText": "500g ground beef", "isOptional": false },
+      { "name": "onion", "displayText": "1 medium onion, diced", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "chili powder", "displayText": "1 tbsp chili powder", "isOptional": false },
+      { "name": "tortillas", "displayText": "8 small flour or corn tortillas", "isOptional": false },
+      { "name": "tomato", "displayText": "2 tomatoes, diced", "isOptional": false },
+      { "name": "lettuce", "displayText": "1 cup shredded lettuce", "isOptional": false },
+      { "name": "cheddar cheese", "displayText": "1/2 cup shredded cheddar cheese", "isOptional": true },
+      { "name": "sour cream", "displayText": "Sour cream for serving", "isOptional": true }
+    ],
+    "steps": [
+      "Heat a large skillet over medium-high heat. Add ground beef and cook, breaking it apart, until browned, about 6-8 minutes. Drain excess fat.",
+      "Add diced onion and garlic to the beef. Cook for 3-4 minutes until onion is softened.",
+      "Stir in cumin, chili powder, and a pinch of salt. Add 1/4 cup water and simmer for 5 minutes until thickened.",
+      "Warm tortillas in a dry skillet or microwave for about 30 seconds.",
+      "Assemble tacos by spooning beef mixture into tortillas and topping with diced tomato, shredded lettuce, cheese, and sour cream."
+    ],
+    "cookTimeMinutes": 20,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "mexican",
+    "dietaryTags": []
+  },
+  {
+    "id": "vegetable-stir-fry",
+    "title": "Vegetable Stir-Fry with Soy Sauce",
+    "description": "A quick and colorful stir-fry loaded with fresh vegetables in a savory sauce.",
+    "ingredients": [
+      { "name": "bell pepper", "displayText": "2 bell peppers, sliced", "isOptional": false },
+      { "name": "broccoli", "displayText": "2 cups broccoli florets", "isOptional": false },
+      { "name": "carrot", "displayText": "2 carrots, julienned", "isOptional": false },
+      { "name": "soy sauce", "displayText": "3 tbsp soy sauce", "isOptional": false },
+      { "name": "sesame oil", "displayText": "1 tbsp sesame oil", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tsp fresh ginger, grated", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "2 tbsp vegetable oil", "isOptional": false },
+      { "name": "cornstarch", "displayText": "1 tsp cornstarch mixed with 2 tbsp water", "isOptional": false }
+    ],
+    "steps": [
+      "In a small bowl, whisk together soy sauce, sesame oil, and the cornstarch slurry. Set aside.",
+      "Heat vegetable oil in a wok or large skillet over high heat until smoking.",
+      "Add carrots and broccoli, stir-fry for 2-3 minutes. Add bell peppers and cook for another 2 minutes, keeping vegetables crisp.",
+      "Push vegetables to the side, add garlic and ginger to the center of the wok. Cook for 30 seconds until fragrant, then toss everything together.",
+      "Pour the sauce over the vegetables and toss to coat evenly. Cook for 1 minute until sauce thickens and glazes the vegetables.",
+      "Serve immediately over steamed rice."
+    ],
+    "cookTimeMinutes": 10,
+    "prepTimeMinutes": 10,
+    "servings": 3,
+    "difficulty": "beginner",
+    "cuisineType": "asian",
+    "dietaryTags": ["vegan", "dairyFree"]
+  },
+  {
+    "id": "classic-cheeseburger",
+    "title": "Classic American Cheeseburger",
+    "description": "Juicy homemade beef patties with melted cheese, fresh lettuce, and tomato on toasted buns.",
+    "ingredients": [
+      { "name": "ground beef", "displayText": "500g ground beef (80/20)", "isOptional": false },
+      { "name": "hamburger buns", "displayText": "4 hamburger buns", "isOptional": false },
+      { "name": "cheddar cheese", "displayText": "4 slices cheddar cheese", "isOptional": false },
+      { "name": "lettuce", "displayText": "4 leaves lettuce", "isOptional": false },
+      { "name": "tomato", "displayText": "1 large tomato, sliced", "isOptional": false },
+      { "name": "onion", "displayText": "1/2 onion, sliced into rings", "isOptional": false },
+      { "name": "salt", "displayText": "Salt and pepper to taste", "isOptional": false },
+      { "name": "butter", "displayText": "1 tbsp butter for toasting buns", "isOptional": true }
+    ],
+    "steps": [
+      "Divide ground beef into 4 equal portions and shape into patties slightly larger than your buns (they shrink as they cook). Season generously with salt and pepper on both sides.",
+      "Heat a cast iron skillet or grill to high heat. Cook patties for 3-4 minutes per side for medium, pressing down gently once when you first place them.",
+      "In the last minute of cooking, place a slice of cheddar on each patty and cover the pan to melt the cheese.",
+      "Toast the buns in the skillet with a little butter until golden, about 1 minute.",
+      "Assemble burgers: bottom bun, lettuce, patty with cheese, tomato slice, onion ring, top bun. Serve immediately."
+    ],
+    "cookTimeMinutes": 10,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "american",
+    "dietaryTags": []
+  },
+  {
+    "id": "hummus-from-scratch",
+    "title": "Classic Hummus",
+    "description": "Smooth, creamy hummus made from scratch with chickpeas, tahini, lemon, and garlic.",
+    "ingredients": [
+      { "name": "chickpeas", "displayText": "1 can (400g) chickpeas, drained and rinsed", "isOptional": false },
+      { "name": "tahini", "displayText": "3 tbsp tahini", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice of 1 lemon", "isOptional": false },
+      { "name": "garlic", "displayText": "2 cloves garlic", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp extra virgin olive oil", "isOptional": false },
+      { "name": "cumin", "displayText": "1/2 tsp ground cumin", "isOptional": false },
+      { "name": "salt", "displayText": "Salt to taste", "isOptional": false },
+      { "name": "paprika", "displayText": "Pinch of paprika for garnish", "isOptional": true }
+    ],
+    "steps": [
+      "Add chickpeas, tahini, lemon juice, garlic, cumin, and a pinch of salt to a food processor.",
+      "Blend on high for 2 minutes, scraping down the sides once. Drizzle in olive oil while processing.",
+      "With the processor running, add 2-3 tablespoons of cold water, one at a time, until the hummus reaches your desired smoothness.",
+      "Taste and adjust salt and lemon juice as needed.",
+      "Transfer to a serving bowl, create a swirl with the back of a spoon, drizzle with olive oil, and sprinkle with paprika. Serve with pita bread or vegetables."
+    ],
+    "cookTimeMinutes": 0,
+    "prepTimeMinutes": 10,
+    "servings": 6,
+    "difficulty": "beginner",
+    "cuisineType": "middleEastern",
+    "dietaryTags": ["vegan", "glutenFree", "dairyFree"]
+  },
+  {
+    "id": "greek-salad",
+    "title": "Greek Salad",
+    "description": "A fresh and vibrant salad with ripe tomatoes, cucumber, olives, and feta cheese.",
+    "ingredients": [
+      { "name": "tomato", "displayText": "3 large ripe tomatoes, cut into wedges", "isOptional": false },
+      { "name": "cucumber", "displayText": "1 English cucumber, sliced", "isOptional": false },
+      { "name": "red onion", "displayText": "1/2 red onion, thinly sliced", "isOptional": false },
+      { "name": "feta cheese", "displayText": "150g feta cheese, crumbled", "isOptional": false },
+      { "name": "kalamata olives", "displayText": "1/2 cup Kalamata olives", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp extra virgin olive oil", "isOptional": false },
+      { "name": "red wine vinegar", "displayText": "1 tbsp red wine vinegar", "isOptional": false },
+      { "name": "oregano", "displayText": "1 tsp dried oregano", "isOptional": false }
+    ],
+    "steps": [
+      "Combine tomato wedges, cucumber slices, red onion, and olives in a large bowl.",
+      "Whisk together olive oil, red wine vinegar, oregano, and a pinch of salt and pepper.",
+      "Pour the dressing over the vegetables and toss gently to combine.",
+      "Top with crumbled feta cheese. Do not toss the feta in, as it should sit on top.",
+      "Let sit for 5 minutes before serving to allow flavors to meld. Serve with crusty bread."
+    ],
+    "cookTimeMinutes": 0,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "mediterranean",
+    "dietaryTags": ["vegetarian", "glutenFree"]
+  },
+  {
+    "id": "egg-fried-rice",
+    "title": "Egg Fried Rice",
+    "description": "Quick and satisfying fried rice with scrambled eggs, green onions, and soy sauce.",
+    "ingredients": [
+      { "name": "rice", "displayText": "3 cups cooked rice (preferably day-old, cold)", "isOptional": false },
+      { "name": "egg", "displayText": "3 large eggs, beaten", "isOptional": false },
+      { "name": "green onion", "displayText": "4 green onions, sliced (whites and greens separated)", "isOptional": false },
+      { "name": "soy sauce", "displayText": "2 tbsp soy sauce", "isOptional": false },
+      { "name": "sesame oil", "displayText": "1 tsp sesame oil", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "2 tbsp vegetable oil", "isOptional": false },
+      { "name": "garlic", "displayText": "2 cloves garlic, minced", "isOptional": false },
+      { "name": "frozen peas", "displayText": "1/2 cup frozen peas", "isOptional": true }
+    ],
+    "steps": [
+      "Heat 1 tbsp vegetable oil in a wok or large skillet over high heat. Pour in beaten eggs and scramble quickly until just set, about 30 seconds. Remove and break into small pieces. Set aside.",
+      "Add remaining oil to the wok. Add green onion whites and garlic, stir-fry for 30 seconds.",
+      "Add cold rice, breaking up any clumps. Spread it in a single layer and let it sear without stirring for 1 minute. Then toss and repeat. This creates the slightly crispy texture.",
+      "Add frozen peas if using, soy sauce, and sesame oil. Toss everything together for 1-2 minutes.",
+      "Return scrambled eggs to the wok and toss to combine. Garnish with green onion tops and serve immediately."
+    ],
+    "cookTimeMinutes": 10,
+    "prepTimeMinutes": 5,
+    "servings": 3,
+    "difficulty": "beginner",
+    "cuisineType": "asian",
+    "dietaryTags": ["dairyFree"]
+  },
+  {
+    "id": "chana-masala",
+    "title": "Chana Masala",
+    "description": "A hearty and aromatic chickpea curry simmered in a spiced tomato sauce.",
+    "ingredients": [
+      { "name": "chickpeas", "displayText": "2 cans (400g each) chickpeas, drained and rinsed", "isOptional": false },
+      { "name": "onion", "displayText": "1 large onion, finely diced", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tbsp fresh ginger, grated", "isOptional": false },
+      { "name": "canned tomatoes", "displayText": "1 can (400g) crushed tomatoes", "isOptional": false },
+      { "name": "garam masala", "displayText": "2 tsp garam masala", "isOptional": false },
+      { "name": "turmeric", "displayText": "1 tsp ground turmeric", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "2 tbsp vegetable oil", "isOptional": false },
+      { "name": "cilantro", "displayText": "Fresh cilantro for garnish", "isOptional": true }
+    ],
+    "steps": [
+      "Heat oil in a large pot over medium heat. Add onion and cook until golden brown, about 7-8 minutes.",
+      "Add garlic and ginger, cook for 1 minute until fragrant.",
+      "Stir in cumin, turmeric, and garam masala. Toast the spices for 30 seconds.",
+      "Pour in crushed tomatoes and stir well. Simmer for 5 minutes until the sauce thickens slightly.",
+      "Add drained chickpeas and 1/2 cup water. Stir to combine and bring to a simmer.",
+      "Cook on medium-low for 20 minutes, stirring occasionally, until the sauce is thick and flavors have melded. Season with salt to taste.",
+      "Garnish with fresh cilantro and serve with basmati rice or naan bread."
+    ],
+    "cookTimeMinutes": 35,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "indian",
+    "dietaryTags": ["vegan", "glutenFree", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "chicken-fajitas",
+    "title": "Chicken Fajitas",
+    "description": "Sizzling strips of seasoned chicken with colorful peppers and onions, served with warm tortillas.",
+    "ingredients": [
+      { "name": "chicken breast", "displayText": "500g chicken breast, sliced into strips", "isOptional": false },
+      { "name": "bell pepper", "displayText": "3 bell peppers (mixed colors), sliced", "isOptional": false },
+      { "name": "onion", "displayText": "1 large onion, sliced", "isOptional": false },
+      { "name": "lime", "displayText": "Juice of 2 limes", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "chili powder", "displayText": "1 tsp chili powder", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "olive oil", "displayText": "2 tbsp olive oil", "isOptional": false },
+      { "name": "tortillas", "displayText": "8 flour tortillas", "isOptional": false }
+    ],
+    "steps": [
+      "In a bowl, toss chicken strips with lime juice, cumin, chili powder, garlic, and a pinch of salt. Let marinate for at least 15 minutes.",
+      "Heat 1 tbsp olive oil in a large skillet or cast iron pan over high heat. Cook chicken strips for 5-6 minutes, turning once, until cooked through and slightly charred. Remove and set aside.",
+      "Add remaining oil to the skillet. Add sliced peppers and onions, cooking on high heat for 4-5 minutes until charred at the edges but still crisp.",
+      "Return chicken to the skillet and toss everything together for 1 minute.",
+      "Warm tortillas in a dry pan or microwave. Serve the fajita mix on a sizzling plate with tortillas, salsa, and sour cream on the side."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "mexican",
+    "dietaryTags": ["dairyFree", "nutFree"]
+  },
+  {
+    "id": "falafel",
+    "title": "Crispy Falafel",
+    "description": "Golden, herb-packed falafel made from scratch, perfect in pitas or on salads.",
+    "ingredients": [
+      { "name": "chickpeas", "displayText": "1 can (400g) chickpeas, drained, rinsed, and patted dry", "isOptional": false },
+      { "name": "onion", "displayText": "1/2 onion, roughly chopped", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic", "isOptional": false },
+      { "name": "parsley", "displayText": "1 cup fresh parsley, packed", "isOptional": false },
+      { "name": "cilantro", "displayText": "1/2 cup fresh cilantro", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "flour", "displayText": "2 tbsp all-purpose flour", "isOptional": false },
+      { "name": "baking powder", "displayText": "1/2 tsp baking powder", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "Oil for pan-frying (about 1/2 inch deep)", "isOptional": false }
+    ],
+    "steps": [
+      "Add chickpeas, onion, garlic, parsley, cilantro, and cumin to a food processor. Pulse until the mixture is finely chopped but not pureed. It should hold together when pressed.",
+      "Transfer to a bowl and stir in flour, baking powder, and salt. Refrigerate the mixture for 30 minutes to firm up.",
+      "Shape the mixture into small patties or balls, about 2 tablespoons each. You should get about 12-14 falafel.",
+      "Heat oil in a skillet over medium heat (about 1/2 inch deep). When oil is shimmering, carefully add falafel in batches.",
+      "Fry for 3-4 minutes per side until golden brown and crispy. Drain on paper towels.",
+      "Serve in pita bread with tahini sauce, pickled vegetables, and fresh salad."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 45,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "middleEastern",
+    "dietaryTags": ["vegan", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "mushroom-risotto",
+    "title": "Mushroom Risotto",
+    "description": "Creamy, luxurious Italian risotto with earthy mushrooms and Parmesan cheese.",
+    "ingredients": [
+      { "name": "arborio rice", "displayText": "1.5 cups Arborio rice", "isOptional": false },
+      { "name": "mushrooms", "displayText": "300g mixed mushrooms, sliced", "isOptional": false },
+      { "name": "onion", "displayText": "1 medium onion, finely diced", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "chicken broth", "displayText": "4 cups warm chicken or vegetable broth", "isOptional": false },
+      { "name": "white wine", "displayText": "1/2 cup dry white wine", "isOptional": false },
+      { "name": "parmesan cheese", "displayText": "1/2 cup freshly grated Parmesan", "isOptional": false },
+      { "name": "butter", "displayText": "3 tbsp butter", "isOptional": false },
+      { "name": "olive oil", "displayText": "2 tbsp olive oil", "isOptional": false },
+      { "name": "thyme", "displayText": "1 tsp fresh thyme leaves", "isOptional": true }
+    ],
+    "steps": [
+      "Heat olive oil and 1 tbsp butter in a large heavy-bottomed pot over medium-high heat. Add mushrooms and cook without stirring for 3-4 minutes until golden. Stir and cook 2 more minutes. Season with salt and remove half the mushrooms for garnish.",
+      "Add onion to the pot with remaining mushrooms. Cook for 3-4 minutes until softened. Add garlic and cook 1 minute.",
+      "Add Arborio rice and stir for 1-2 minutes until the edges become translucent.",
+      "Pour in white wine and stir constantly until fully absorbed.",
+      "Begin adding warm broth one ladle at a time, stirring frequently. Wait until each addition is mostly absorbed before adding the next. This process takes about 18-20 minutes.",
+      "When rice is creamy and al dente, remove from heat. Stir in remaining 2 tbsp butter and Parmesan cheese. Season with salt and pepper.",
+      "Serve in warm bowls, topped with reserved mushrooms and thyme leaves."
+    ],
+    "cookTimeMinutes": 35,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "italian",
+    "dietaryTags": ["vegetarian", "glutenFree"]
+  },
+  {
+    "id": "pad-thai",
+    "title": "Pad Thai",
+    "description": "Sweet, sour, and savory Thai rice noodles with shrimp, peanuts, and lime.",
+    "ingredients": [
+      { "name": "rice noodles", "displayText": "200g flat rice noodles", "isOptional": false },
+      { "name": "shrimp", "displayText": "250g shrimp, peeled and deveined", "isOptional": false },
+      { "name": "egg", "displayText": "2 large eggs", "isOptional": false },
+      { "name": "bean sprouts", "displayText": "1 cup bean sprouts", "isOptional": false },
+      { "name": "green onion", "displayText": "3 green onions, cut into 2-inch pieces", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "peanuts", "displayText": "1/4 cup roasted peanuts, crushed", "isOptional": false },
+      { "name": "fish sauce", "displayText": "3 tbsp fish sauce", "isOptional": false },
+      { "name": "brown sugar", "displayText": "2 tbsp brown sugar", "isOptional": false },
+      { "name": "lime", "displayText": "1 lime, cut into wedges", "isOptional": false }
+    ],
+    "steps": [
+      "Soak rice noodles in warm water for 20-30 minutes until pliable but not fully soft. Drain well.",
+      "Mix fish sauce, brown sugar, and 1 tbsp water in a small bowl to make the sauce.",
+      "Heat 1 tbsp oil in a wok over high heat. Cook shrimp for 1-2 minutes per side until pink. Remove and set aside.",
+      "Add a little more oil. Crack in eggs and scramble quickly for 30 seconds.",
+      "Add garlic and stir for 15 seconds. Add drained noodles and the sauce. Toss constantly for 2-3 minutes until noodles are tender and coated.",
+      "Return shrimp, add bean sprouts and green onions. Toss for 1 more minute.",
+      "Serve topped with crushed peanuts and lime wedges on the side."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 30,
+    "servings": 3,
+    "difficulty": "intermediate",
+    "cuisineType": "asian",
+    "dietaryTags": ["dairyFree", "glutenFree", "pescatarian"]
+  },
+  {
+    "id": "black-bean-quesadillas",
+    "title": "Black Bean and Cheese Quesadillas",
+    "description": "Crispy tortillas filled with seasoned black beans, melted cheese, and salsa.",
+    "ingredients": [
+      { "name": "black beans", "displayText": "1 can (400g) black beans, drained and rinsed", "isOptional": false },
+      { "name": "tortillas", "displayText": "4 large flour tortillas", "isOptional": false },
+      { "name": "cheddar cheese", "displayText": "1.5 cups shredded cheddar or Monterey Jack cheese", "isOptional": false },
+      { "name": "cumin", "displayText": "1/2 tsp ground cumin", "isOptional": false },
+      { "name": "lime", "displayText": "Juice of 1 lime", "isOptional": false },
+      { "name": "cilantro", "displayText": "2 tbsp fresh cilantro, chopped", "isOptional": true },
+      { "name": "salsa", "displayText": "Salsa for serving", "isOptional": true },
+      { "name": "butter", "displayText": "1 tbsp butter for cooking", "isOptional": false }
+    ],
+    "steps": [
+      "In a bowl, roughly mash black beans with a fork, leaving some beans whole. Stir in cumin, lime juice, cilantro, and a pinch of salt.",
+      "Lay out a tortilla and spread half with the black bean mixture. Top with a generous layer of shredded cheese. Fold the tortilla in half.",
+      "Melt a small amount of butter in a skillet over medium heat. Cook the quesadilla for 2-3 minutes per side until the tortilla is golden and crispy and the cheese is melted.",
+      "Repeat with remaining tortillas and filling.",
+      "Cut each quesadilla into wedges and serve with salsa, sour cream, and guacamole."
+    ],
+    "cookTimeMinutes": 12,
+    "prepTimeMinutes": 8,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "mexican",
+    "dietaryTags": ["vegetarian", "nutFree"]
+  },
+  {
+    "id": "shakshuka",
+    "title": "Shakshuka",
+    "description": "Eggs poached in a spiced tomato and pepper sauce, a staple Middle Eastern breakfast.",
+    "ingredients": [
+      { "name": "egg", "displayText": "4-6 large eggs", "isOptional": false },
+      { "name": "canned tomatoes", "displayText": "1 can (400g) crushed tomatoes", "isOptional": false },
+      { "name": "onion", "displayText": "1 medium onion, diced", "isOptional": false },
+      { "name": "bell pepper", "displayText": "1 red bell pepper, diced", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "paprika", "displayText": "1 tsp paprika", "isOptional": false },
+      { "name": "olive oil", "displayText": "2 tbsp olive oil", "isOptional": false },
+      { "name": "feta cheese", "displayText": "Crumbled feta for serving", "isOptional": true },
+      { "name": "parsley", "displayText": "Fresh parsley for garnish", "isOptional": true }
+    ],
+    "steps": [
+      "Heat olive oil in a large, deep skillet over medium heat. Add onion and bell pepper, cooking for 5-6 minutes until softened.",
+      "Add garlic, cumin, and paprika. Stir for 1 minute until fragrant.",
+      "Pour in crushed tomatoes, season with salt and pepper, and simmer for 10 minutes until the sauce thickens slightly.",
+      "Using a spoon, make 4-6 small wells in the sauce. Crack an egg into each well.",
+      "Cover the skillet and cook on medium-low for 5-8 minutes until the egg whites are set but yolks are still runny.",
+      "Top with crumbled feta and fresh parsley. Serve immediately with crusty bread for dipping."
+    ],
+    "cookTimeMinutes": 25,
+    "prepTimeMinutes": 10,
+    "servings": 3,
+    "difficulty": "beginner",
+    "cuisineType": "middleEastern",
+    "dietaryTags": ["vegetarian", "glutenFree", "nutFree"]
+  },
+  {
+    "id": "chicken-caesar-salad",
+    "title": "Chicken Caesar Salad",
+    "description": "Crisp romaine lettuce with grilled chicken, crunchy croutons, and creamy Caesar dressing.",
+    "ingredients": [
+      { "name": "chicken breast", "displayText": "2 chicken breasts", "isOptional": false },
+      { "name": "romaine lettuce", "displayText": "1 large head romaine lettuce, chopped", "isOptional": false },
+      { "name": "parmesan cheese", "displayText": "1/3 cup shaved Parmesan", "isOptional": false },
+      { "name": "bread", "displayText": "2 slices bread, cubed for croutons", "isOptional": false },
+      { "name": "garlic", "displayText": "2 cloves garlic, minced", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice of 1 lemon", "isOptional": false },
+      { "name": "olive oil", "displayText": "4 tbsp olive oil", "isOptional": false },
+      { "name": "mayonnaise", "displayText": "3 tbsp mayonnaise", "isOptional": false },
+      { "name": "dijon mustard", "displayText": "1 tsp Dijon mustard", "isOptional": false }
+    ],
+    "steps": [
+      "Season chicken breasts with salt, pepper, and a drizzle of olive oil. Grill or pan-sear over medium-high heat for 5-6 minutes per side until cooked through (internal temp 165F/74C). Let rest 5 minutes, then slice.",
+      "For croutons, toss bread cubes with 1 tbsp olive oil, a pinch of salt, and half the garlic. Toast in a skillet over medium heat for 5-6 minutes, tossing occasionally, until golden and crunchy.",
+      "Make the dressing: whisk together mayonnaise, remaining garlic, lemon juice, Dijon mustard, 2 tbsp olive oil, and a generous amount of grated Parmesan. Thin with a splash of water if needed.",
+      "In a large bowl, toss chopped romaine with enough dressing to coat. Add croutons and toss gently.",
+      "Divide salad among plates, top with sliced chicken and shaved Parmesan. Serve immediately."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "american",
+    "dietaryTags": ["nutFree"]
+  },
+  {
+    "id": "thai-green-curry",
+    "title": "Thai Green Curry with Chicken",
+    "description": "A fragrant and creamy Thai curry with tender chicken, vegetables, and basil.",
+    "ingredients": [
+      { "name": "chicken thigh", "displayText": "400g boneless chicken thighs, sliced", "isOptional": false },
+      { "name": "coconut milk", "displayText": "1 can (400ml) full-fat coconut milk", "isOptional": false },
+      { "name": "green curry paste", "displayText": "3 tbsp green curry paste", "isOptional": false },
+      { "name": "bamboo shoots", "displayText": "1/2 cup bamboo shoots", "isOptional": true },
+      { "name": "bell pepper", "displayText": "1 bell pepper, sliced", "isOptional": false },
+      { "name": "fish sauce", "displayText": "2 tbsp fish sauce", "isOptional": false },
+      { "name": "brown sugar", "displayText": "1 tbsp brown sugar", "isOptional": false },
+      { "name": "basil", "displayText": "1/2 cup fresh Thai or regular basil leaves", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "1 tbsp vegetable oil", "isOptional": false }
+    ],
+    "steps": [
+      "Heat oil in a large pot over medium-high heat. Add green curry paste and stir for 1 minute until fragrant.",
+      "Pour in about 1/3 of the coconut milk (the thick part from the top of the can). Stir into the paste and cook for 2 minutes until the oils start to separate.",
+      "Add sliced chicken and cook for 3-4 minutes, stirring to coat in the curry mixture.",
+      "Pour in the remaining coconut milk, fish sauce, and brown sugar. Add bell pepper and bamboo shoots if using. Bring to a gentle simmer.",
+      "Cook for 10-12 minutes until chicken is cooked through and vegetables are tender.",
+      "Remove from heat, stir in fresh basil leaves, and serve over steamed jasmine rice."
+    ],
+    "cookTimeMinutes": 20,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "asian",
+    "dietaryTags": ["glutenFree", "dairyFree"]
+  },
+  {
+    "id": "caprese-pasta",
+    "title": "Caprese Pasta",
+    "description": "A light Italian pasta tossed with fresh tomatoes, mozzarella, and fragrant basil.",
+    "ingredients": [
+      { "name": "penne", "displayText": "400g penne pasta", "isOptional": false },
+      { "name": "tomato", "displayText": "3 cups cherry tomatoes, halved", "isOptional": false },
+      { "name": "mozzarella cheese", "displayText": "200g fresh mozzarella, cubed", "isOptional": false },
+      { "name": "basil", "displayText": "1/3 cup fresh basil leaves, torn", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp extra virgin olive oil", "isOptional": false },
+      { "name": "balsamic vinegar", "displayText": "1 tbsp balsamic vinegar", "isOptional": false },
+      { "name": "salt", "displayText": "Salt and pepper to taste", "isOptional": false }
+    ],
+    "steps": [
+      "Cook penne in salted boiling water according to package directions until al dente. Reserve 1/2 cup pasta water, then drain.",
+      "While pasta cooks, heat olive oil in a large skillet over medium heat. Add garlic and cook for 30 seconds. Add cherry tomatoes and cook for 3-4 minutes until they start to soften and release their juices.",
+      "Add the drained pasta to the skillet. Toss with the tomatoes, adding a splash of pasta water to loosen.",
+      "Remove from heat and gently fold in cubed mozzarella and torn basil. The residual heat will slightly melt the cheese.",
+      "Drizzle with balsamic vinegar, season with salt and pepper, and serve immediately."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "italian",
+    "dietaryTags": ["vegetarian", "nutFree"]
+  },
+  {
+    "id": "butter-chicken",
+    "title": "Butter Chicken (Murgh Makhani)",
+    "description": "Succulent chicken in a rich, buttery tomato cream sauce with warm spices.",
+    "ingredients": [
+      { "name": "chicken thigh", "displayText": "500g boneless chicken thighs, cut into pieces", "isOptional": false },
+      { "name": "butter", "displayText": "3 tbsp butter", "isOptional": false },
+      { "name": "onion", "displayText": "1 large onion, finely diced", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tbsp fresh ginger, grated", "isOptional": false },
+      { "name": "canned tomatoes", "displayText": "1 can (400g) crushed tomatoes", "isOptional": false },
+      { "name": "heavy cream", "displayText": "1/2 cup heavy cream", "isOptional": false },
+      { "name": "garam masala", "displayText": "2 tsp garam masala", "isOptional": false },
+      { "name": "turmeric", "displayText": "1/2 tsp turmeric", "isOptional": false },
+      { "name": "honey", "displayText": "1 tbsp honey", "isOptional": false }
+    ],
+    "steps": [
+      "Season chicken pieces with salt, turmeric, and 1 tsp garam masala. In a large skillet, melt 1 tbsp butter over medium-high heat and sear chicken on all sides, about 5 minutes. Remove and set aside.",
+      "In the same skillet, melt remaining butter. Saute onion for 5 minutes until soft. Add garlic and ginger, cook 1 minute.",
+      "Add remaining garam masala and stir for 30 seconds. Pour in crushed tomatoes and simmer for 10 minutes.",
+      "For a smoother sauce, blend the mixture with an immersion blender or transfer to a blender and return to the skillet. If you prefer chunky, skip this step.",
+      "Stir in heavy cream and honey. Return chicken to the sauce and simmer on low for 15 minutes until chicken is tender and sauce is thick.",
+      "Season with salt to taste. Serve over basmati rice with naan on the side."
+    ],
+    "cookTimeMinutes": 40,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "indian",
+    "dietaryTags": ["glutenFree", "nutFree"]
+  },
+  {
+    "id": "mediterranean-grain-bowl",
+    "title": "Mediterranean Grain Bowl",
+    "description": "A nutritious bowl with quinoa, roasted vegetables, chickpeas, and a tangy lemon-herb dressing.",
+    "ingredients": [
+      { "name": "quinoa", "displayText": "1 cup quinoa, rinsed", "isOptional": false },
+      { "name": "chickpeas", "displayText": "1 can (400g) chickpeas, drained and rinsed", "isOptional": false },
+      { "name": "cucumber", "displayText": "1 cucumber, diced", "isOptional": false },
+      { "name": "cherry tomatoes", "displayText": "1 cup cherry tomatoes, halved", "isOptional": false },
+      { "name": "red onion", "displayText": "1/4 red onion, thinly sliced", "isOptional": false },
+      { "name": "feta cheese", "displayText": "100g feta cheese, crumbled", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice of 1 lemon", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp olive oil", "isOptional": false },
+      { "name": "oregano", "displayText": "1 tsp dried oregano", "isOptional": false }
+    ],
+    "steps": [
+      "Cook quinoa according to package directions (typically 1 cup quinoa to 2 cups water, simmer 15 minutes). Fluff with a fork and let cool slightly.",
+      "Toss chickpeas with 1 tbsp olive oil, a pinch of paprika, salt, and pepper. Roast on a baking sheet at 200C/400F for 20 minutes until crispy.",
+      "Whisk together remaining olive oil, lemon juice, oregano, and a pinch of salt for the dressing.",
+      "Assemble bowls: divide quinoa among bowls and top with cucumber, cherry tomatoes, red onion, and crispy chickpeas.",
+      "Drizzle with lemon-herb dressing and top with crumbled feta. Serve at room temperature or chilled."
+    ],
+    "cookTimeMinutes": 25,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "mediterranean",
+    "dietaryTags": ["vegetarian", "glutenFree", "nutFree"]
+  },
+  {
+    "id": "mac-and-cheese",
+    "title": "Stovetop Mac and Cheese",
+    "description": "Ultra-creamy homemade mac and cheese made entirely on the stove in under 30 minutes.",
+    "ingredients": [
+      { "name": "elbow macaroni", "displayText": "400g elbow macaroni", "isOptional": false },
+      { "name": "cheddar cheese", "displayText": "2 cups sharp cheddar cheese, shredded", "isOptional": false },
+      { "name": "milk", "displayText": "2 cups whole milk", "isOptional": false },
+      { "name": "butter", "displayText": "3 tbsp butter", "isOptional": false },
+      { "name": "flour", "displayText": "3 tbsp all-purpose flour", "isOptional": false },
+      { "name": "dijon mustard", "displayText": "1 tsp Dijon mustard", "isOptional": false },
+      { "name": "garlic powder", "displayText": "1/2 tsp garlic powder", "isOptional": false },
+      { "name": "salt", "displayText": "Salt and pepper to taste", "isOptional": false }
+    ],
+    "steps": [
+      "Cook macaroni in salted boiling water according to package directions until al dente. Drain and set aside.",
+      "In the same pot, melt butter over medium heat. Whisk in flour and cook for 1-2 minutes to form a roux, stirring constantly.",
+      "Gradually pour in milk while whisking continuously to prevent lumps. Cook for 4-5 minutes until the sauce thickens and coats the back of a spoon.",
+      "Remove from heat and stir in shredded cheddar, Dijon mustard, and garlic powder. Stir until cheese is completely melted and sauce is smooth.",
+      "Add the cooked macaroni back to the pot and fold into the cheese sauce. Season with salt and pepper.",
+      "Serve immediately while hot and creamy."
+    ],
+    "cookTimeMinutes": 20,
+    "prepTimeMinutes": 5,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "american",
+    "dietaryTags": ["vegetarian", "nutFree"]
+  },
+  {
+    "id": "teriyaki-salmon",
+    "title": "Teriyaki Salmon",
+    "description": "Glazed salmon fillets with a sweet and savory homemade teriyaki sauce.",
+    "ingredients": [
+      { "name": "salmon fillet", "displayText": "4 salmon fillets (about 150g each)", "isOptional": false },
+      { "name": "soy sauce", "displayText": "1/4 cup soy sauce", "isOptional": false },
+      { "name": "honey", "displayText": "2 tbsp honey", "isOptional": false },
+      { "name": "rice vinegar", "displayText": "1 tbsp rice vinegar", "isOptional": false },
+      { "name": "garlic", "displayText": "2 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tsp fresh ginger, grated", "isOptional": false },
+      { "name": "sesame oil", "displayText": "1 tsp sesame oil", "isOptional": false },
+      { "name": "green onion", "displayText": "2 green onions, sliced for garnish", "isOptional": true },
+      { "name": "sesame seeds", "displayText": "1 tsp sesame seeds for garnish", "isOptional": true }
+    ],
+    "steps": [
+      "Whisk together soy sauce, honey, rice vinegar, garlic, ginger, and sesame oil in a small bowl.",
+      "Place salmon fillets in a shallow dish and pour half the teriyaki sauce over them. Marinate for 15-30 minutes.",
+      "Heat a non-stick skillet over medium-high heat. Place salmon fillets skin-side up and cook for 3-4 minutes until a golden crust forms.",
+      "Flip the salmon and cook for another 3-4 minutes. Pour the remaining teriyaki sauce into the pan and let it bubble and reduce for 1-2 minutes, spooning it over the fish.",
+      "Serve salmon over steamed rice, garnished with sliced green onions and sesame seeds."
+    ],
+    "cookTimeMinutes": 10,
+    "prepTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "asian",
+    "dietaryTags": ["dairyFree", "nutFree", "pescatarian"]
+  },
+  {
+    "id": "classic-french-omelette",
+    "title": "Classic French Omelette",
+    "description": "A silky, perfectly folded omelette with soft cheese and fresh herbs.",
+    "ingredients": [
+      { "name": "egg", "displayText": "3 large eggs", "isOptional": false },
+      { "name": "butter", "displayText": "1 tbsp butter", "isOptional": false },
+      { "name": "gruyere cheese", "displayText": "2 tbsp grated Gruyere or Swiss cheese", "isOptional": false },
+      { "name": "chives", "displayText": "1 tbsp fresh chives, finely snipped", "isOptional": false },
+      { "name": "salt", "displayText": "Pinch of salt", "isOptional": false },
+      { "name": "black pepper", "displayText": "Pinch of black pepper", "isOptional": false }
+    ],
+    "steps": [
+      "Crack eggs into a bowl. Add salt and pepper. Beat with a fork until yolks and whites are fully combined with no streaks remaining.",
+      "Heat a non-stick 8-inch skillet over medium heat. Add butter and swirl to coat the entire pan as it melts and foams.",
+      "When the butter foam subsides, pour in the eggs. Let them sit for 10 seconds to set the bottom.",
+      "Using a spatula, gently push the set edges toward the center while tilting the pan so uncooked egg flows to fill the gap. Repeat until the eggs are mostly set but the top is still slightly creamy.",
+      "Sprinkle cheese and chives over one half of the omelette. Fold the other half over the filling.",
+      "Slide the omelette onto a warm plate. The entire process should take about 2 minutes. Serve immediately."
+    ],
+    "cookTimeMinutes": 3,
+    "prepTimeMinutes": 2,
+    "servings": 1,
+    "difficulty": "intermediate",
+    "cuisineType": "other",
+    "dietaryTags": ["vegetarian", "glutenFree", "nutFree", "lowCarb"]
+  },
+  {
+    "id": "chicken-shawarma-bowl",
+    "title": "Chicken Shawarma Bowl",
+    "description": "Warmly spiced chicken served over rice with pickled onions, hummus, and garlic sauce.",
+    "ingredients": [
+      { "name": "chicken thigh", "displayText": "500g boneless chicken thighs", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "paprika", "displayText": "1 tsp paprika", "isOptional": false },
+      { "name": "turmeric", "displayText": "1/2 tsp turmeric", "isOptional": false },
+      { "name": "cinnamon", "displayText": "1/4 tsp cinnamon", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "olive oil", "displayText": "2 tbsp olive oil", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice of 1 lemon", "isOptional": false },
+      { "name": "rice", "displayText": "2 cups cooked rice for serving", "isOptional": false },
+      { "name": "cucumber", "displayText": "1/2 cucumber, diced", "isOptional": true }
+    ],
+    "steps": [
+      "Mix cumin, paprika, turmeric, cinnamon, garlic, olive oil, lemon juice, and salt in a bowl. Add chicken thighs and coat thoroughly. Marinate for at least 30 minutes or up to overnight.",
+      "Heat a skillet or grill pan over medium-high heat. Cook chicken thighs for 5-6 minutes per side until charred and cooked through (internal temp 165F/74C).",
+      "Let chicken rest for 5 minutes, then slice into strips.",
+      "Assemble bowls: rice on the bottom, topped with sliced chicken, diced cucumber, a dollop of hummus, and pickled onions if you have them.",
+      "Drizzle with a simple garlic yogurt sauce (yogurt, minced garlic, lemon juice, salt) and serve with warm pita."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 35,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "middleEastern",
+    "dietaryTags": ["glutenFree", "nutFree"]
+  },
+  {
+    "id": "penne-arrabbiata",
+    "title": "Penne all'Arrabbiata",
+    "description": "A fiery Italian pasta with a spicy tomato sauce, garlic, and fresh parsley.",
+    "ingredients": [
+      { "name": "penne", "displayText": "400g penne pasta", "isOptional": false },
+      { "name": "canned tomatoes", "displayText": "1 can (400g) San Marzano tomatoes", "isOptional": false },
+      { "name": "garlic", "displayText": "5 cloves garlic, thinly sliced", "isOptional": false },
+      { "name": "red pepper flakes", "displayText": "1 tsp red pepper flakes (more to taste)", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp extra virgin olive oil", "isOptional": false },
+      { "name": "parsley", "displayText": "2 tbsp fresh parsley, chopped", "isOptional": false },
+      { "name": "salt", "displayText": "Salt to taste", "isOptional": false }
+    ],
+    "steps": [
+      "Cook penne in a large pot of salted boiling water until al dente. Reserve 1 cup pasta water before draining.",
+      "While pasta cooks, heat olive oil in a large skillet over medium heat. Add garlic slices and red pepper flakes. Cook gently for 2 minutes until garlic is golden but not burnt.",
+      "Crush the canned tomatoes by hand or with a spoon as you add them to the skillet. Season with salt and simmer for 12-15 minutes until the sauce has reduced and thickened.",
+      "Add drained pasta to the sauce along with a splash of pasta water. Toss over heat for 1-2 minutes until the sauce clings to the pasta.",
+      "Remove from heat, toss in parsley, and serve immediately."
+    ],
+    "cookTimeMinutes": 20,
+    "prepTimeMinutes": 5,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "italian",
+    "dietaryTags": ["vegan", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "beef-and-broccoli",
+    "title": "Beef and Broccoli Stir-Fry",
+    "description": "Tender slices of beef with crisp broccoli in a rich garlic-ginger soy sauce.",
+    "ingredients": [
+      { "name": "beef sirloin", "displayText": "400g beef sirloin, thinly sliced against the grain", "isOptional": false },
+      { "name": "broccoli", "displayText": "3 cups broccoli florets", "isOptional": false },
+      { "name": "soy sauce", "displayText": "3 tbsp soy sauce", "isOptional": false },
+      { "name": "brown sugar", "displayText": "1 tbsp brown sugar", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tbsp fresh ginger, grated", "isOptional": false },
+      { "name": "cornstarch", "displayText": "1 tbsp cornstarch mixed with 3 tbsp water", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "2 tbsp vegetable oil", "isOptional": false },
+      { "name": "sesame oil", "displayText": "1 tsp sesame oil", "isOptional": false }
+    ],
+    "steps": [
+      "In a bowl, mix soy sauce, brown sugar, sesame oil, and the cornstarch slurry. Set aside.",
+      "Heat 1 tbsp vegetable oil in a wok over high heat. Add beef in a single layer and sear without moving for 1-2 minutes. Flip and cook 1 minute more. Remove and set aside (beef will finish cooking later).",
+      "Add remaining oil to the wok. Stir-fry broccoli for 3-4 minutes until bright green and crisp-tender. Add 2 tbsp water if needed to help steam.",
+      "Add garlic and ginger, stir for 30 seconds. Return beef to the wok.",
+      "Pour in the sauce and toss everything together. Cook for 1-2 minutes until the sauce thickens and coats the beef and broccoli.",
+      "Serve immediately over steamed white rice."
+    ],
+    "cookTimeMinutes": 12,
+    "prepTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "asian",
+    "dietaryTags": ["dairyFree", "nutFree"]
+  },
+  {
+    "id": "tabbouleh",
+    "title": "Tabbouleh",
+    "description": "A refreshing Lebanese herb salad with bulgur wheat, tomatoes, and a bright lemon dressing.",
+    "ingredients": [
+      { "name": "bulgur wheat", "displayText": "1/2 cup fine bulgur wheat", "isOptional": false },
+      { "name": "parsley", "displayText": "2 cups fresh parsley, finely chopped", "isOptional": false },
+      { "name": "mint", "displayText": "1/4 cup fresh mint, finely chopped", "isOptional": false },
+      { "name": "tomato", "displayText": "2 medium tomatoes, finely diced", "isOptional": false },
+      { "name": "green onion", "displayText": "3 green onions, thinly sliced", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice of 2 lemons", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp extra virgin olive oil", "isOptional": false },
+      { "name": "salt", "displayText": "Salt and pepper to taste", "isOptional": false }
+    ],
+    "steps": [
+      "Place bulgur wheat in a bowl and pour 1/2 cup boiling water over it. Cover and let sit for 15-20 minutes until the water is absorbed and bulgur is tender. Fluff with a fork.",
+      "While bulgur soaks, finely chop the parsley, mint, and tomatoes. The herbs should be the star, so chop plenty.",
+      "In a large bowl, combine the cooled bulgur, parsley, mint, tomatoes, and green onions.",
+      "Whisk together lemon juice, olive oil, salt, and pepper. Pour over the salad and toss thoroughly.",
+      "Let the tabbouleh rest for 10-15 minutes for flavors to meld. Taste and adjust lemon and salt as needed. Serve at room temperature."
+    ],
+    "cookTimeMinutes": 0,
+    "prepTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "middleEastern",
+    "dietaryTags": ["vegan", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "enchiladas-verdes",
+    "title": "Chicken Enchiladas Verdes",
+    "description": "Corn tortillas filled with shredded chicken, smothered in tangy green salsa and melted cheese.",
+    "ingredients": [
+      { "name": "chicken breast", "displayText": "2 chicken breasts, cooked and shredded", "isOptional": false },
+      { "name": "tortillas", "displayText": "8 corn tortillas", "isOptional": false },
+      { "name": "salsa verde", "displayText": "2 cups salsa verde (store-bought or homemade)", "isOptional": false },
+      { "name": "monterey jack cheese", "displayText": "1.5 cups shredded Monterey Jack cheese", "isOptional": false },
+      { "name": "sour cream", "displayText": "1/2 cup sour cream", "isOptional": false },
+      { "name": "onion", "displayText": "1/2 onion, finely diced", "isOptional": false },
+      { "name": "garlic", "displayText": "2 cloves garlic, minced", "isOptional": false },
+      { "name": "cilantro", "displayText": "Fresh cilantro for garnish", "isOptional": true },
+      { "name": "vegetable oil", "displayText": "1 tbsp vegetable oil", "isOptional": false }
+    ],
+    "steps": [
+      "Preheat oven to 190C/375F. Heat oil in a skillet and saute onion and garlic for 3 minutes. Mix with shredded chicken and 1/2 cup of the cheese.",
+      "Warm corn tortillas in a dry skillet or microwave to make them pliable (about 15 seconds each in microwave wrapped in a damp towel).",
+      "Spread 1/2 cup salsa verde on the bottom of a 9x13 baking dish.",
+      "Fill each tortilla with the chicken mixture, roll up tightly, and place seam-side down in the dish.",
+      "Pour remaining salsa verde over the enchiladas. Dollop sour cream over the top and sprinkle with remaining cheese.",
+      "Bake for 20-25 minutes until cheese is melted and bubbly. Garnish with fresh cilantro and serve."
+    ],
+    "cookTimeMinutes": 30,
+    "prepTimeMinutes": 20,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "mexican",
+    "dietaryTags": ["glutenFree"]
+  },
+  {
+    "id": "dal-tadka",
+    "title": "Dal Tadka",
+    "description": "Comforting Indian lentil stew finished with a sizzling tempered spice topping.",
+    "ingredients": [
+      { "name": "red lentils", "displayText": "1 cup red lentils (masoor dal), rinsed", "isOptional": false },
+      { "name": "onion", "displayText": "1 medium onion, finely diced", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tbsp fresh ginger, grated", "isOptional": false },
+      { "name": "tomato", "displayText": "2 medium tomatoes, diced", "isOptional": false },
+      { "name": "turmeric", "displayText": "1/2 tsp turmeric", "isOptional": false },
+      { "name": "cumin seeds", "displayText": "1 tsp cumin seeds", "isOptional": false },
+      { "name": "ghee", "displayText": "2 tbsp ghee or butter", "isOptional": false },
+      { "name": "red pepper flakes", "displayText": "1/2 tsp red pepper flakes", "isOptional": false },
+      { "name": "cilantro", "displayText": "Fresh cilantro for garnish", "isOptional": true }
+    ],
+    "steps": [
+      "Rinse lentils until water runs clear. Add to a pot with 3 cups water, turmeric, and a pinch of salt. Bring to a boil, then simmer for 20-25 minutes until lentils are completely soft and breaking apart. Stir occasionally and add water if needed.",
+      "While lentils cook, heat 1 tbsp ghee in a skillet. Saute onion for 5 minutes until golden. Add half the garlic and all the ginger, cook 1 minute. Add tomatoes and cook for 5 minutes until they break down into a sauce.",
+      "Stir the tomato-onion mixture into the cooked lentils. Simmer together for 5 minutes. Adjust salt and consistency (add water for thinner dal).",
+      "For the tadka (temper): heat remaining ghee in a small pan until very hot. Add cumin seeds and let them sizzle for 10 seconds. Add remaining garlic and red pepper flakes, cook 15 seconds until garlic turns golden.",
+      "Pour the sizzling tadka directly over the dal. Garnish with fresh cilantro and serve with steamed rice or naan."
+    ],
+    "cookTimeMinutes": 35,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "indian",
+    "dietaryTags": ["vegetarian", "glutenFree", "nutFree"]
+  },
+  {
+    "id": "banana-pancakes",
+    "title": "Banana Pancakes",
+    "description": "Fluffy, naturally sweet pancakes made with ripe bananas and a hint of cinnamon.",
+    "ingredients": [
+      { "name": "banana", "displayText": "2 ripe bananas, mashed", "isOptional": false },
+      { "name": "egg", "displayText": "2 large eggs", "isOptional": false },
+      { "name": "flour", "displayText": "1 cup all-purpose flour", "isOptional": false },
+      { "name": "milk", "displayText": "3/4 cup milk", "isOptional": false },
+      { "name": "baking powder", "displayText": "2 tsp baking powder", "isOptional": false },
+      { "name": "cinnamon", "displayText": "1/2 tsp ground cinnamon", "isOptional": false },
+      { "name": "butter", "displayText": "Butter for cooking", "isOptional": false },
+      { "name": "maple syrup", "displayText": "Maple syrup for serving", "isOptional": true }
+    ],
+    "steps": [
+      "In a large bowl, mash bananas until smooth. Beat in eggs and milk.",
+      "In a separate bowl, whisk together flour, baking powder, cinnamon, and a pinch of salt.",
+      "Pour the wet ingredients into the dry and stir until just combined. A few small lumps are fine. Do not overmix.",
+      "Heat a non-stick skillet or griddle over medium heat. Add a small pat of butter.",
+      "Pour 1/4 cup of batter per pancake. Cook until bubbles form on the surface and edges look set, about 2-3 minutes. Flip and cook 1-2 minutes more until golden.",
+      "Serve stacked with extra banana slices and maple syrup."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 5,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "american",
+    "dietaryTags": ["vegetarian", "nutFree"]
+  },
+  {
+    "id": "lemon-herb-grilled-chicken",
+    "title": "Lemon Herb Grilled Chicken",
+    "description": "Juicy chicken marinated in lemon, garlic, and fresh herbs, grilled to perfection.",
+    "ingredients": [
+      { "name": "chicken thigh", "displayText": "6 bone-in chicken thighs", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice and zest of 2 lemons", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp olive oil", "isOptional": false },
+      { "name": "oregano", "displayText": "1 tbsp dried oregano", "isOptional": false },
+      { "name": "thyme", "displayText": "1 tsp dried thyme", "isOptional": false },
+      { "name": "salt", "displayText": "Salt and pepper to taste", "isOptional": false }
+    ],
+    "steps": [
+      "In a bowl, whisk together lemon juice, lemon zest, garlic, olive oil, oregano, thyme, salt, and pepper.",
+      "Place chicken thighs in a dish or zip-lock bag and pour marinade over them. Coat well and marinate for at least 1 hour or up to overnight in the fridge.",
+      "Preheat grill or grill pan to medium-high heat. Oil the grates lightly.",
+      "Grill chicken thighs skin-side down for 6-7 minutes until the skin is crispy and has good grill marks. Flip and cook for another 6-7 minutes until internal temp reaches 165F/74C.",
+      "Let chicken rest for 5 minutes before serving. Serve with a squeeze of fresh lemon, roasted potatoes, or a simple salad."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 65,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "mediterranean",
+    "dietaryTags": ["glutenFree", "dairyFree", "nutFree", "lowCarb"]
+  },
+  {
+    "id": "tofu-stir-fry-peanut-sauce",
+    "title": "Crispy Tofu with Peanut Sauce",
+    "description": "Golden pan-fried tofu cubes served with a creamy, savory peanut dipping sauce.",
+    "ingredients": [
+      { "name": "tofu", "displayText": "400g extra-firm tofu, pressed and cubed", "isOptional": false },
+      { "name": "peanut butter", "displayText": "3 tbsp smooth peanut butter", "isOptional": false },
+      { "name": "soy sauce", "displayText": "2 tbsp soy sauce", "isOptional": false },
+      { "name": "lime", "displayText": "Juice of 1 lime", "isOptional": false },
+      { "name": "honey", "displayText": "1 tbsp honey (or maple syrup for vegan)", "isOptional": false },
+      { "name": "garlic", "displayText": "2 cloves garlic, minced", "isOptional": false },
+      { "name": "cornstarch", "displayText": "2 tbsp cornstarch", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "3 tbsp vegetable oil", "isOptional": false },
+      { "name": "green onion", "displayText": "2 green onions, sliced for garnish", "isOptional": true },
+      { "name": "sesame seeds", "displayText": "Sesame seeds for garnish", "isOptional": true }
+    ],
+    "steps": [
+      "Press tofu for at least 15 minutes by wrapping in paper towels and placing a heavy object on top. Cut into 3/4-inch cubes.",
+      "Toss tofu cubes with cornstarch and a pinch of salt until evenly coated.",
+      "Heat vegetable oil in a large non-stick skillet over medium-high heat. Add tofu in a single layer and cook without moving for 3-4 minutes until golden on the bottom. Turn pieces and repeat until crispy on all sides, about 10 minutes total.",
+      "While tofu cooks, make the peanut sauce: whisk together peanut butter, soy sauce, lime juice, honey, garlic, and 2-3 tbsp warm water until smooth.",
+      "Serve crispy tofu drizzled with peanut sauce or with the sauce on the side for dipping. Garnish with green onions and sesame seeds. Serve over rice or with stir-fried vegetables."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 20,
+    "servings": 3,
+    "difficulty": "beginner",
+    "cuisineType": "asian",
+    "dietaryTags": ["vegetarian", "dairyFree"]
+  },
+  {
+    "id": "minestrone-soup",
+    "title": "Minestrone Soup",
+    "description": "A hearty Italian vegetable soup loaded with beans, pasta, and seasonal vegetables.",
+    "ingredients": [
+      { "name": "onion", "displayText": "1 large onion, diced", "isOptional": false },
+      { "name": "carrot", "displayText": "2 carrots, diced", "isOptional": false },
+      { "name": "celery", "displayText": "2 stalks celery, diced", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "canned tomatoes", "displayText": "1 can (400g) diced tomatoes", "isOptional": false },
+      { "name": "cannellini beans", "displayText": "1 can (400g) cannellini beans, drained", "isOptional": false },
+      { "name": "small pasta", "displayText": "1/2 cup small pasta (ditalini or elbow)", "isOptional": false },
+      { "name": "zucchini", "displayText": "1 medium zucchini, diced", "isOptional": false },
+      { "name": "vegetable broth", "displayText": "4 cups vegetable broth", "isOptional": false },
+      { "name": "olive oil", "displayText": "2 tbsp olive oil", "isOptional": false }
+    ],
+    "steps": [
+      "Heat olive oil in a large pot over medium heat. Add onion, carrot, and celery. Cook for 5-6 minutes until softened.",
+      "Add garlic and cook for 1 minute. Add diced tomatoes, vegetable broth, and a bay leaf if you have one.",
+      "Bring to a boil, then reduce to a simmer. Cook for 10 minutes.",
+      "Add zucchini, cannellini beans, and pasta. Simmer for another 10-12 minutes until pasta is cooked and vegetables are tender.",
+      "Season generously with salt, pepper, and a pinch of dried oregano or basil.",
+      "Serve in deep bowls with a drizzle of olive oil, grated Parmesan, and crusty bread on the side."
+    ],
+    "cookTimeMinutes": 30,
+    "prepTimeMinutes": 15,
+    "servings": 6,
+    "difficulty": "beginner",
+    "cuisineType": "italian",
+    "dietaryTags": ["vegan", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "chicken-burrito-bowl",
+    "title": "Chicken Burrito Bowl",
+    "description": "A deconstructed burrito with seasoned chicken, cilantro-lime rice, black beans, and all the fixings.",
+    "ingredients": [
+      { "name": "chicken breast", "displayText": "2 chicken breasts", "isOptional": false },
+      { "name": "rice", "displayText": "1.5 cups long-grain rice", "isOptional": false },
+      { "name": "black beans", "displayText": "1 can (400g) black beans, drained and rinsed", "isOptional": false },
+      { "name": "lime", "displayText": "Juice of 2 limes", "isOptional": false },
+      { "name": "cilantro", "displayText": "1/4 cup fresh cilantro, chopped", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "chili powder", "displayText": "1 tsp chili powder", "isOptional": false },
+      { "name": "corn", "displayText": "1 cup corn kernels (canned or frozen)", "isOptional": false },
+      { "name": "avocado", "displayText": "1 avocado, sliced", "isOptional": true },
+      { "name": "olive oil", "displayText": "2 tbsp olive oil", "isOptional": false }
+    ],
+    "steps": [
+      "Season chicken breasts with cumin, chili powder, salt, and a drizzle of olive oil. Cook in a hot skillet for 5-6 minutes per side until cooked through. Rest for 5 minutes, then slice.",
+      "Cook rice according to package directions. When done, fluff and stir in lime juice and chopped cilantro.",
+      "Warm black beans and corn separately in a small pot or microwave with a pinch of cumin and salt.",
+      "Assemble bowls: start with a base of cilantro-lime rice, then add black beans, corn, and sliced chicken.",
+      "Top with sliced avocado, salsa, a squeeze of lime, and any other desired toppings like sour cream or shredded cheese."
+    ],
+    "cookTimeMinutes": 25,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "mexican",
+    "dietaryTags": ["glutenFree", "nutFree"]
+  },
+  {
+    "id": "miso-soup",
+    "title": "Miso Soup",
+    "description": "A comforting and traditional Japanese soup with tofu, seaweed, and green onions.",
+    "ingredients": [
+      { "name": "miso paste", "displayText": "3 tbsp white or yellow miso paste", "isOptional": false },
+      { "name": "tofu", "displayText": "150g silken or soft tofu, cubed", "isOptional": false },
+      { "name": "dried seaweed", "displayText": "2 tbsp dried wakame seaweed", "isOptional": false },
+      { "name": "green onion", "displayText": "2 green onions, thinly sliced", "isOptional": false },
+      { "name": "dashi granules", "displayText": "1 tsp dashi granules (or vegetable broth)", "isOptional": false }
+    ],
+    "steps": [
+      "Bring 4 cups of water to a simmer in a pot. Add dashi granules and stir to dissolve.",
+      "Add dried wakame seaweed and simmer for 2 minutes until rehydrated and tender.",
+      "Add cubed tofu gently and let it warm through for 1-2 minutes.",
+      "Remove the pot from heat. Place miso paste in a ladle or small bowl, add a splash of the hot broth, and stir to dissolve the miso until smooth. Then stir the dissolved miso back into the pot. Never boil miso directly as it kills the beneficial cultures and dulls the flavor.",
+      "Ladle into bowls and garnish with sliced green onions. Serve immediately."
+    ],
+    "cookTimeMinutes": 10,
+    "prepTimeMinutes": 5,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "asian",
+    "dietaryTags": ["vegan", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "lamb-kofta",
+    "title": "Lamb Kofta",
+    "description": "Spiced ground lamb skewers grilled until charred and juicy, served with yogurt sauce.",
+    "ingredients": [
+      { "name": "ground lamb", "displayText": "500g ground lamb", "isOptional": false },
+      { "name": "onion", "displayText": "1/2 onion, grated", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "coriander", "displayText": "1 tsp ground coriander", "isOptional": false },
+      { "name": "paprika", "displayText": "1/2 tsp paprika", "isOptional": false },
+      { "name": "parsley", "displayText": "2 tbsp fresh parsley, finely chopped", "isOptional": false },
+      { "name": "salt", "displayText": "Salt and pepper to taste", "isOptional": false },
+      { "name": "yogurt", "displayText": "1/2 cup plain yogurt for sauce", "isOptional": true }
+    ],
+    "steps": [
+      "In a large bowl, combine ground lamb, grated onion, garlic, cumin, coriander, paprika, parsley, salt, and pepper. Mix thoroughly with your hands.",
+      "Divide the mixture into 8 portions. Shape each portion around a skewer in an elongated oval shape, about 4 inches long. If you do not have skewers, shape into small oval patties.",
+      "Refrigerate for 15-20 minutes to help them hold their shape.",
+      "Preheat a grill or grill pan to medium-high heat. Lightly oil the grates.",
+      "Grill kofta for 3-4 minutes per side until charred on the outside and cooked through.",
+      "Make a quick yogurt sauce by mixing yogurt with a clove of minced garlic, a squeeze of lemon, and salt. Serve kofta with pita bread, salad, and the yogurt sauce."
+    ],
+    "cookTimeMinutes": 10,
+    "prepTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "middleEastern",
+    "dietaryTags": ["glutenFree", "nutFree"]
+  },
+  {
+    "id": "shrimp-scampi",
+    "title": "Shrimp Scampi",
+    "description": "Plump shrimp sauteed in garlic butter and white wine, tossed with linguine.",
+    "ingredients": [
+      { "name": "shrimp", "displayText": "400g large shrimp, peeled and deveined", "isOptional": false },
+      { "name": "linguine", "displayText": "350g linguine", "isOptional": false },
+      { "name": "garlic", "displayText": "5 cloves garlic, thinly sliced", "isOptional": false },
+      { "name": "butter", "displayText": "3 tbsp butter", "isOptional": false },
+      { "name": "olive oil", "displayText": "2 tbsp olive oil", "isOptional": false },
+      { "name": "white wine", "displayText": "1/2 cup dry white wine", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice of 1 lemon", "isOptional": false },
+      { "name": "red pepper flakes", "displayText": "1/4 tsp red pepper flakes", "isOptional": false },
+      { "name": "parsley", "displayText": "2 tbsp fresh parsley, chopped", "isOptional": false }
+    ],
+    "steps": [
+      "Cook linguine in salted boiling water until al dente. Reserve 1 cup pasta water, then drain.",
+      "Heat olive oil and 1 tbsp butter in a large skillet over medium-high heat. Season shrimp with salt and pepper, then cook for 1-2 minutes per side until pink. Remove and set aside.",
+      "Reduce heat to medium. Add remaining butter and garlic to the skillet. Cook for 1 minute until fragrant. Add red pepper flakes.",
+      "Pour in white wine and lemon juice. Let it simmer and reduce by half, about 2-3 minutes.",
+      "Add the drained linguine and return the shrimp. Toss everything together, adding pasta water as needed to create a light, silky sauce.",
+      "Finish with fresh parsley and serve immediately with crusty bread."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "italian",
+    "dietaryTags": ["nutFree", "pescatarian"]
+  },
+  {
+    "id": "palak-paneer",
+    "title": "Palak Paneer",
+    "description": "Cubes of paneer cheese in a vibrant, spiced spinach puree.",
+    "ingredients": [
+      { "name": "paneer", "displayText": "250g paneer, cut into cubes", "isOptional": false },
+      { "name": "spinach", "displayText": "500g fresh spinach (or 300g frozen)", "isOptional": false },
+      { "name": "onion", "displayText": "1 medium onion, diced", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tbsp fresh ginger, grated", "isOptional": false },
+      { "name": "green chili", "displayText": "1 green chili, chopped (optional for heat)", "isOptional": true },
+      { "name": "cumin seeds", "displayText": "1 tsp cumin seeds", "isOptional": false },
+      { "name": "garam masala", "displayText": "1 tsp garam masala", "isOptional": false },
+      { "name": "heavy cream", "displayText": "2 tbsp heavy cream", "isOptional": false },
+      { "name": "ghee", "displayText": "2 tbsp ghee or butter", "isOptional": false }
+    ],
+    "steps": [
+      "Blanch fresh spinach in boiling water for 2 minutes, then transfer to ice water. Drain and blend into a smooth puree. Set aside.",
+      "Heat 1 tbsp ghee in a pan. Lightly fry paneer cubes on all sides until golden, about 2 minutes per side. Remove and set aside.",
+      "In the same pan, heat remaining ghee. Add cumin seeds and let them sizzle for 10 seconds. Add onion and cook for 4-5 minutes until golden.",
+      "Add garlic, ginger, and green chili. Cook for 1 minute. Add garam masala and stir for 30 seconds.",
+      "Pour in the spinach puree and stir well. Simmer for 5 minutes. Add cream and stir to combine.",
+      "Gently fold in the fried paneer cubes. Simmer for 3-4 more minutes. Season with salt and serve hot with naan or rice."
+    ],
+    "cookTimeMinutes": 25,
+    "prepTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "indian",
+    "dietaryTags": ["vegetarian", "glutenFree", "nutFree"]
+  },
+  {
+    "id": "pulled-pork-sandwiches",
+    "title": "Slow-Cooker Pulled Pork Sandwiches",
+    "description": "Tender, slow-cooked pork shoulder shredded and tossed in tangy BBQ sauce on soft buns.",
+    "ingredients": [
+      { "name": "pork shoulder", "displayText": "1kg boneless pork shoulder", "isOptional": false },
+      { "name": "bbq sauce", "displayText": "1 cup BBQ sauce", "isOptional": false },
+      { "name": "onion", "displayText": "1 large onion, sliced", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "brown sugar", "displayText": "2 tbsp brown sugar", "isOptional": false },
+      { "name": "paprika", "displayText": "1 tbsp smoked paprika", "isOptional": false },
+      { "name": "apple cider vinegar", "displayText": "2 tbsp apple cider vinegar", "isOptional": false },
+      { "name": "hamburger buns", "displayText": "6-8 soft buns", "isOptional": false },
+      { "name": "salt", "displayText": "Salt and pepper to taste", "isOptional": false }
+    ],
+    "steps": [
+      "Rub pork shoulder all over with smoked paprika, brown sugar, salt, and pepper.",
+      "Place sliced onion and garlic in the bottom of a slow cooker. Set the pork on top. Pour apple cider vinegar and 1/2 cup BBQ sauce over the meat.",
+      "Cook on low for 8 hours or high for 4-5 hours until the pork is extremely tender and falls apart when prodded with a fork.",
+      "Remove pork and shred with two forks. Discard excess fat and liquid or strain and use as needed.",
+      "Toss shredded pork with remaining 1/2 cup BBQ sauce. Add more to taste.",
+      "Pile pulled pork onto soft buns. Serve with coleslaw on the side or right on the sandwich."
+    ],
+    "cookTimeMinutes": 300,
+    "prepTimeMinutes": 15,
+    "servings": 6,
+    "difficulty": "beginner",
+    "cuisineType": "american",
+    "dietaryTags": ["dairyFree", "nutFree"]
+  },
+  {
+    "id": "fattoush-salad",
+    "title": "Fattoush Salad",
+    "description": "A bright Lebanese salad with crispy pita chips, fresh vegetables, and a zesty sumac dressing.",
+    "ingredients": [
+      { "name": "pita bread", "displayText": "2 pita breads, torn into pieces", "isOptional": false },
+      { "name": "romaine lettuce", "displayText": "1 head romaine lettuce, chopped", "isOptional": false },
+      { "name": "tomato", "displayText": "2 medium tomatoes, diced", "isOptional": false },
+      { "name": "cucumber", "displayText": "1 cucumber, diced", "isOptional": false },
+      { "name": "red onion", "displayText": "1/4 red onion, thinly sliced", "isOptional": false },
+      { "name": "sumac", "displayText": "1 tbsp ground sumac", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice of 1 lemon", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp olive oil", "isOptional": false },
+      { "name": "mint", "displayText": "2 tbsp fresh mint, chopped", "isOptional": false }
+    ],
+    "steps": [
+      "Preheat oven to 200C/400F. Toss torn pita pieces with 1 tbsp olive oil and a pinch of salt. Spread on a baking sheet and bake for 8-10 minutes until golden and crispy.",
+      "In a large bowl, combine chopped lettuce, tomatoes, cucumber, red onion, and fresh mint.",
+      "Whisk together remaining olive oil, lemon juice, sumac, and a pinch of salt to make the dressing.",
+      "Pour the dressing over the vegetables and toss well.",
+      "Add the crispy pita chips just before serving and toss gently so they stay crunchy. Serve immediately."
+    ],
+    "cookTimeMinutes": 10,
+    "prepTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "middleEastern",
+    "dietaryTags": ["vegan", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "spanish-tortilla",
+    "title": "Spanish Tortilla (Tortilla Espanola)",
+    "description": "A classic Spanish egg and potato omelette, golden on the outside and creamy within.",
+    "ingredients": [
+      { "name": "potato", "displayText": "4 medium potatoes, peeled and thinly sliced", "isOptional": false },
+      { "name": "egg", "displayText": "6 large eggs", "isOptional": false },
+      { "name": "onion", "displayText": "1 medium onion, thinly sliced", "isOptional": false },
+      { "name": "olive oil", "displayText": "1/2 cup olive oil", "isOptional": false },
+      { "name": "salt", "displayText": "Salt to taste", "isOptional": false }
+    ],
+    "steps": [
+      "Heat olive oil in a 10-inch non-stick skillet over medium heat. Add potato slices and onion, spreading them evenly. Cook gently for 15-20 minutes, turning occasionally, until potatoes are completely tender but not browned. The oil should be gently bubbling, not frying.",
+      "Beat eggs in a large bowl with a generous pinch of salt. Drain the cooked potatoes and onions (reserve the oil) and add them to the beaten eggs. Stir gently and let sit for 5 minutes.",
+      "Return 2 tbsp of the reserved oil to the skillet over medium heat. Pour in the egg-potato mixture and spread evenly. Cook for 5-6 minutes on medium-low heat until the bottom is golden and the edges are set.",
+      "Place a large plate over the skillet and carefully flip the tortilla onto the plate. Slide it back into the skillet to cook the other side for 3-4 minutes.",
+      "Slide the finished tortilla onto a serving plate. Let it rest for 5 minutes before cutting into wedges. Serve warm or at room temperature."
+    ],
+    "cookTimeMinutes": 30,
+    "prepTimeMinutes": 10,
+    "servings": 6,
+    "difficulty": "advanced",
+    "cuisineType": "mediterranean",
+    "dietaryTags": ["vegetarian", "glutenFree", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "japanese-chicken-katsu",
+    "title": "Chicken Katsu",
+    "description": "Crispy panko-crusted chicken cutlets served with tangy tonkatsu sauce and shredded cabbage.",
+    "ingredients": [
+      { "name": "chicken breast", "displayText": "2 large chicken breasts, halved horizontally", "isOptional": false },
+      { "name": "panko breadcrumbs", "displayText": "1.5 cups panko breadcrumbs", "isOptional": false },
+      { "name": "egg", "displayText": "2 large eggs, beaten", "isOptional": false },
+      { "name": "flour", "displayText": "1/2 cup all-purpose flour", "isOptional": false },
+      { "name": "vegetable oil", "displayText": "Oil for frying (about 1 inch deep)", "isOptional": false },
+      { "name": "cabbage", "displayText": "2 cups finely shredded cabbage", "isOptional": false },
+      { "name": "tonkatsu sauce", "displayText": "Tonkatsu sauce for serving (or Worcestershire mixed with ketchup)", "isOptional": false },
+      { "name": "salt", "displayText": "Salt and pepper to taste", "isOptional": false }
+    ],
+    "steps": [
+      "Place each chicken breast half between plastic wrap and pound to an even 1/2-inch thickness. Season both sides with salt and pepper.",
+      "Set up a breading station: flour in one shallow dish, beaten eggs in another, and panko in a third.",
+      "Coat each chicken piece in flour (shake off excess), dip in egg, then press firmly into panko breadcrumbs on both sides.",
+      "Heat oil in a deep skillet to 170C/340F. Fry chicken in batches for 4-5 minutes per side until deep golden brown and cooked through (internal temp 165F/74C). Drain on a wire rack.",
+      "Let rest for 2 minutes, then slice into strips. Serve over rice with shredded cabbage and a generous drizzle of tonkatsu sauce."
+    ],
+    "cookTimeMinutes": 15,
+    "prepTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "asian",
+    "dietaryTags": ["dairyFree", "nutFree"]
+  },
+  {
+    "id": "roasted-cauliflower-tahini",
+    "title": "Roasted Cauliflower with Tahini Dressing",
+    "description": "Whole roasted cauliflower caramelized to perfection, drizzled with a lemony tahini sauce.",
+    "ingredients": [
+      { "name": "cauliflower", "displayText": "1 large head cauliflower, leaves and stem trimmed", "isOptional": false },
+      { "name": "olive oil", "displayText": "3 tbsp olive oil", "isOptional": false },
+      { "name": "tahini", "displayText": "3 tbsp tahini", "isOptional": false },
+      { "name": "lemon", "displayText": "Juice of 1 lemon", "isOptional": false },
+      { "name": "garlic", "displayText": "2 cloves garlic, minced", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "paprika", "displayText": "1/2 tsp smoked paprika", "isOptional": false },
+      { "name": "parsley", "displayText": "Fresh parsley for garnish", "isOptional": true },
+      { "name": "pomegranate seeds", "displayText": "Pomegranate seeds for garnish", "isOptional": true }
+    ],
+    "steps": [
+      "Preheat oven to 200C/400F. Cut the cauliflower into thick steaks or large florets.",
+      "Toss cauliflower with olive oil, cumin, smoked paprika, salt, and pepper. Spread on a baking sheet in a single layer.",
+      "Roast for 30-35 minutes, flipping halfway through, until deeply golden and caramelized on the edges.",
+      "While cauliflower roasts, make the tahini dressing: whisk together tahini, lemon juice, garlic, a pinch of salt, and 2-3 tbsp cold water until smooth and drizzlable.",
+      "Arrange roasted cauliflower on a serving plate, drizzle generously with tahini dressing, and garnish with parsley and pomegranate seeds if using."
+    ],
+    "cookTimeMinutes": 35,
+    "prepTimeMinutes": 10,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "middleEastern",
+    "dietaryTags": ["vegan", "glutenFree", "dairyFree"]
+  },
+  {
+    "id": "beef-chili",
+    "title": "Classic Beef Chili",
+    "description": "A thick, hearty chili loaded with ground beef, beans, tomatoes, and warm spices.",
+    "ingredients": [
+      { "name": "ground beef", "displayText": "500g ground beef", "isOptional": false },
+      { "name": "kidney beans", "displayText": "1 can (400g) kidney beans, drained and rinsed", "isOptional": false },
+      { "name": "canned tomatoes", "displayText": "1 can (400g) crushed tomatoes", "isOptional": false },
+      { "name": "onion", "displayText": "1 large onion, diced", "isOptional": false },
+      { "name": "garlic", "displayText": "4 cloves garlic, minced", "isOptional": false },
+      { "name": "bell pepper", "displayText": "1 bell pepper, diced", "isOptional": false },
+      { "name": "chili powder", "displayText": "2 tbsp chili powder", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "tomato paste", "displayText": "2 tbsp tomato paste", "isOptional": false },
+      { "name": "olive oil", "displayText": "1 tbsp olive oil", "isOptional": false }
+    ],
+    "steps": [
+      "Heat olive oil in a large pot over medium-high heat. Add ground beef and cook, breaking apart, until browned, about 6-8 minutes. Drain excess fat if needed.",
+      "Add onion, bell pepper, and garlic. Cook for 4-5 minutes until softened.",
+      "Stir in chili powder, cumin, and tomato paste. Cook for 1 minute to toast the spices.",
+      "Add crushed tomatoes, kidney beans, and 1/2 cup water. Stir well and bring to a boil.",
+      "Reduce heat to low and simmer, partially covered, for 30-40 minutes, stirring occasionally, until thick and rich. Add more water if it gets too thick.",
+      "Season with salt and pepper. Serve in bowls topped with shredded cheese, sour cream, and sliced green onions."
+    ],
+    "cookTimeMinutes": 45,
+    "prepTimeMinutes": 15,
+    "servings": 6,
+    "difficulty": "beginner",
+    "cuisineType": "american",
+    "dietaryTags": ["glutenFree", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "ramen-soft-boiled-egg",
+    "title": "Homemade Shoyu Ramen",
+    "description": "A rich soy-based ramen broth with noodles, soft-boiled egg, and savory toppings.",
+    "ingredients": [
+      { "name": "ramen noodles", "displayText": "2 portions fresh or dried ramen noodles", "isOptional": false },
+      { "name": "chicken broth", "displayText": "4 cups chicken broth", "isOptional": false },
+      { "name": "soy sauce", "displayText": "3 tbsp soy sauce", "isOptional": false },
+      { "name": "sesame oil", "displayText": "1 tsp sesame oil", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tbsp fresh ginger, sliced", "isOptional": false },
+      { "name": "egg", "displayText": "2 eggs (for soft-boiled)", "isOptional": false },
+      { "name": "green onion", "displayText": "2 green onions, sliced", "isOptional": false },
+      { "name": "nori", "displayText": "2 sheets nori (dried seaweed)", "isOptional": true },
+      { "name": "mushrooms", "displayText": "1 cup mushrooms, sliced", "isOptional": true }
+    ],
+    "steps": [
+      "Soft-boil the eggs: bring water to a boil, gently lower eggs in, cook for exactly 6.5 minutes, then transfer to ice water for 5 minutes. Peel and set aside.",
+      "In a pot, bring chicken broth to a simmer with garlic and ginger slices. Cook for 10 minutes to infuse flavor. Remove ginger slices.",
+      "Add soy sauce and sesame oil to the broth. Taste and adjust seasoning. If using mushrooms, add them and cook for 3 minutes.",
+      "Cook ramen noodles separately according to package directions. Drain well.",
+      "Divide noodles between two deep bowls. Ladle the hot broth over the noodles.",
+      "Cut the soft-boiled eggs in half and place on top. Garnish with sliced green onions, nori sheets, and any other toppings you like. Serve immediately while steaming hot."
+    ],
+    "cookTimeMinutes": 20,
+    "prepTimeMinutes": 15,
+    "servings": 2,
+    "difficulty": "intermediate",
+    "cuisineType": "asian",
+    "dietaryTags": ["dairyFree", "nutFree"]
+  },
+  {
+    "id": "moroccan-chickpea-stew",
+    "title": "Moroccan Chickpea and Vegetable Stew",
+    "description": "A warming, aromatic stew with chickpeas, sweet potato, and North African spices.",
+    "ingredients": [
+      { "name": "chickpeas", "displayText": "1 can (400g) chickpeas, drained and rinsed", "isOptional": false },
+      { "name": "sweet potato", "displayText": "2 medium sweet potatoes, peeled and cubed", "isOptional": false },
+      { "name": "onion", "displayText": "1 large onion, diced", "isOptional": false },
+      { "name": "garlic", "displayText": "3 cloves garlic, minced", "isOptional": false },
+      { "name": "canned tomatoes", "displayText": "1 can (400g) diced tomatoes", "isOptional": false },
+      { "name": "cumin", "displayText": "1 tsp ground cumin", "isOptional": false },
+      { "name": "cinnamon", "displayText": "1/2 tsp ground cinnamon", "isOptional": false },
+      { "name": "turmeric", "displayText": "1/2 tsp turmeric", "isOptional": false },
+      { "name": "vegetable broth", "displayText": "2 cups vegetable broth", "isOptional": false },
+      { "name": "olive oil", "displayText": "2 tbsp olive oil", "isOptional": false }
+    ],
+    "steps": [
+      "Heat olive oil in a large pot over medium heat. Saute onion for 5 minutes until softened. Add garlic and cook 1 minute.",
+      "Add cumin, cinnamon, and turmeric. Stir for 30 seconds until fragrant.",
+      "Add sweet potato cubes, diced tomatoes, chickpeas, and vegetable broth. Stir to combine.",
+      "Bring to a boil, then reduce heat and simmer for 25-30 minutes until sweet potatoes are tender.",
+      "Season with salt and pepper. For a thicker stew, mash some of the sweet potato against the side of the pot.",
+      "Serve over couscous or with crusty bread. Garnish with fresh cilantro and a squeeze of lemon."
+    ],
+    "cookTimeMinutes": 35,
+    "prepTimeMinutes": 15,
+    "servings": 4,
+    "difficulty": "beginner",
+    "cuisineType": "other",
+    "dietaryTags": ["vegan", "glutenFree", "dairyFree", "nutFree"]
+  },
+  {
+    "id": "korean-beef-bulgogi",
+    "title": "Korean Beef Bulgogi",
+    "description": "Sweet and savory marinated beef, grilled or pan-seared, a beloved Korean classic.",
+    "ingredients": [
+      { "name": "beef sirloin", "displayText": "500g beef sirloin, thinly sliced", "isOptional": false },
+      { "name": "soy sauce", "displayText": "4 tbsp soy sauce", "isOptional": false },
+      { "name": "brown sugar", "displayText": "2 tbsp brown sugar", "isOptional": false },
+      { "name": "sesame oil", "displayText": "2 tbsp sesame oil", "isOptional": false },
+      { "name": "garlic", "displayText": "5 cloves garlic, minced", "isOptional": false },
+      { "name": "ginger", "displayText": "1 tbsp fresh ginger, grated", "isOptional": false },
+      { "name": "pear", "displayText": "1/4 Asian pear, grated (or 1 tbsp pear juice)", "isOptional": false },
+      { "name": "green onion", "displayText": "3 green onions, sliced", "isOptional": false },
+      { "name": "sesame seeds", "displayText": "1 tbsp sesame seeds", "isOptional": true },
+      { "name": "black pepper", "displayText": "1/2 tsp black pepper", "isOptional": false }
+    ],
+    "steps": [
+      "In a large bowl, combine soy sauce, brown sugar, sesame oil, garlic, ginger, grated pear, half the green onions, and black pepper. Mix well.",
+      "Add thinly sliced beef and toss to coat every piece. Cover and marinate in the fridge for at least 1 hour or overnight for best results.",
+      "Heat a skillet, grill pan, or actual grill to high heat. Cook beef in batches, spreading pieces out in a single layer without crowding.",
+      "Cook for 2-3 minutes per side until caramelized and slightly charred. The sugar in the marinade creates beautiful browning.",
+      "Transfer to a serving plate, garnish with remaining green onions and sesame seeds. Serve with steamed rice, kimchi, and lettuce wraps."
+    ],
+    "cookTimeMinutes": 10,
+    "prepTimeMinutes": 70,
+    "servings": 4,
+    "difficulty": "intermediate",
+    "cuisineType": "asian",
+    "dietaryTags": ["dairyFree"]
+  }
+]

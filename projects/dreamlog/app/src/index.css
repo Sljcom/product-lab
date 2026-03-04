@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito Variable", system-ui, sans-serif;
+
+  --color-lavender: #7C3AED;
+  --color-lavender-light: #A78BFA;
+  --color-lavender-dark: #5B21B6;
+  --color-teal: #14B8A6;
+  --color-teal-light: #5EEAD4;
+  --color-teal-dark: #0D9488;
+  --color-peach: #FB923C;
+  --color-rose-soft: #F472B6;
+  --color-night: #0F172A;
+  --color-cream: #FFFBF5;
+  --color-dusk: #1E293B;
+  --color-dusk-light: #334155;
+  --color-moonlight: #F1F5F9;
+  --color-charcoal: #1E293B;
+  --color-mist: #94A3B8;
+  --color-mint: #34D399;
+  --color-amber: #FBBF24;
+  --color-coral: #FB7185;
+
+  --shadow-glow: 0 0 20px rgba(124, 58, 237, 0.1);
+  --shadow-glow-strong: 0 0 30px rgba(124, 58, 237, 0.2);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: var(--color-night);
+  color: var(--color-moonlight);
+}
+
+.light body,
+.light .bg-night {
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+}
+
+.light .bg-dusk {
+  background-color: white;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-night);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-dusk-light);
+  border-radius: 3px;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  width: 100%;
+}
+input[type="range"]::-webkit-slider-track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-dusk-light);
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-lavender);
+  margin-top: -8px;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.3);
+}
+input[type="range"]::-moz-range-track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-dusk-light);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-lavender);
+  border: none;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.3);
+}

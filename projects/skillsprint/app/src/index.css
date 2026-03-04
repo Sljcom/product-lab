@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: oklch(0.97 0.02 265);
+  --color-primary-100: oklch(0.93 0.04 265);
+  --color-primary-200: oklch(0.87 0.08 265);
+  --color-primary-300: oklch(0.79 0.12 265);
+  --color-primary-400: oklch(0.70 0.16 265);
+  --color-primary-500: oklch(0.59 0.20 265);
+  --color-primary-600: oklch(0.50 0.20 265);
+  --color-primary-700: oklch(0.44 0.18 265);
+  --color-primary-800: oklch(0.37 0.14 265);
+  --color-primary-900: oklch(0.31 0.10 265);
+
+  --color-accent-400: oklch(0.78 0.16 60);
+  --color-accent-500: oklch(0.72 0.18 60);
+  --color-accent-600: oklch(0.65 0.20 60);
+
+  --color-success-500: oklch(0.72 0.19 145);
+  --color-warning-500: oklch(0.80 0.18 80);
+  --color-danger-500: oklch(0.63 0.20 25);
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary-500;
+  }
+}

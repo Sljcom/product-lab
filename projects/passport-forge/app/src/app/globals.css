@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand Colors */
+  --color-forge-blue: #1B4965;
+  --color-forge-blue-dark: #153a52;
+  --color-forge-teal: #62B6CB;
+  --color-forge-teal-light: rgba(98, 182, 203, 0.15);
+  --color-craft-gold: #CAA53D;
+  --color-craft-gold-dark: #b89435;
+  --color-craft-gold-light: rgba(202, 165, 61, 0.15);
+  --color-leaf-green: #2D6A4F;
+
+  /* Semantic Colors */
+  --color-success: #059669;
+  --color-success-light: #ECFDF5;
+  --color-warning: #D97706;
+  --color-warning-light: #FFFBEB;
+  --color-error: #DC2626;
+  --color-error-light: #FEF2F2;
+  --color-info: #3B82F6;
+  --color-info-light: #EFF6FF;
+
+  /* Neutral Palette */
+  --color-ink: #1A1A2E;
+  --color-charcoal: #3D3D4F;
+  --color-slate: #6B7280;
+  --color-cloud: #E5E7EB;
+  --color-mist: #F3F4F6;
+  --color-snow: #FAFBFC;
+
+  /* Typography */
+  --font-serif: "DM Serif Display", Georgia, serif;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  /* Border Radius */
+  --radius-card: 12px;
+  --radius-button: 8px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-card-hover: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  background-color: var(--color-snow);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Skeleton shimmer animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, var(--color-mist) 25%, var(--color-cloud) 50%, var(--color-mist) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}

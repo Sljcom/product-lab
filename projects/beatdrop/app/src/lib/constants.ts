@@ -1,0 +1,13 @@
+export const MAX_STEPS = 16;
+export const MAX_TRACKS = 4;
+export const MIN_BPM = 60;
+export const MAX_BPM = 200;
+export const DEFAULT_BPM = 120;
+export const DEFAULT_KIT_ID = "808-trap";
+export const MAX_GUEST_SAVES = 3;
+export const MAX_ROOM_PLAYERS = 4;
+export const VOTE_DEBOUNCE_MS = 500;
+export const SAVE_THROTTLE_MS = 5000;
+export const GRID_UPDATE_THROTTLE_MS = 100;
+export const LOCAL_STORAGE_BEATS_KEY = "beatdrop-beats";
+export const LOCAL_STORAGE_CONSENT_KEY = "beatdrop-consent";

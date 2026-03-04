@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* WordForge Brand Colors */
+  --color-forge-amber: #F59E0B;
+  --color-forge-amber-deep: #D97706;
+  --color-forge-orange: #EA580C;
+  --color-forge-valid: #10B981;
+  --color-forge-invalid: #EF4444;
+  --color-forge-streak: #F97316;
+
+  /* Neutral Palette */
+  --color-ink: #1C1917;
+  --color-slate: #44403C;
+  --color-stone: #78716C;
+  --color-parchment: #FAFAF9;
+
+  /* Fonts */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background-color: var(--color-parchment);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100dvh;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-forge-amber);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

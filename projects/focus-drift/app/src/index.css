@@ -1,0 +1,302 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-heading: "DM Sans Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-cream: #FAFAF7;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F3F2EE;
+  --color-primary: #1A7A6D;
+  --color-primary-hover: #146B5F;
+  --color-secondary: #D4A847;
+  --color-secondary-hover: #C49A3A;
+  --color-accent: #8B7EC8;
+  --color-accent-hover: #7A6DB8;
+  --color-text-primary: #2C2C2C;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+  --color-border: #E5E3DE;
+  --color-success: #2D8B5E;
+
+  --color-cat-nature: #4CAF8A;
+  --color-cat-urban: #D4A847;
+  --color-cat-ambient: #C27A5B;
+  --color-cat-music: #7C6DB8;
+  --color-cat-focus: #5A8EC2;
+}
+
+/* Custom range slider with track fill */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  --slider-value: 50%;
+  --slider-fill: var(--color-primary);
+  --slider-track: var(--color-border);
+}
+
+.dark input[type="range"] {
+  --slider-fill: #2DD4A8;
+  --slider-track: #2E2E36;
+}
+
+/* Category-colored sliders for sound tiles */
+input[type="range"].slider-nature { --slider-fill: var(--color-cat-nature); }
+input[type="range"].slider-urban { --slider-fill: var(--color-cat-urban); }
+input[type="range"].slider-ambient { --slider-fill: var(--color-cat-ambient); }
+input[type="range"].slider-music { --slider-fill: var(--color-cat-music); }
+input[type="range"].slider-focus { --slider-fill: var(--color-cat-focus); }
+
+.dark input[type="range"].slider-nature { --slider-fill: #5DDBA8; }
+.dark input[type="range"].slider-urban { --slider-fill: #F0C75E; }
+.dark input[type="range"].slider-ambient { --slider-fill: #E09070; }
+.dark input[type="range"].slider-music { --slider-fill: #A89FD4; }
+.dark input[type="range"].slider-focus { --slider-fill: #7DB4E0; }
+
+/* Binaural beats slider — uses accent/lavender color */
+input[type="range"].slider-binaural { --slider-fill: var(--color-accent); }
+.dark input[type="range"].slider-binaural { --slider-fill: #A89FD4; }
+
+input[type="range"]::-webkit-slider-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    to right,
+    var(--slider-fill) 0%,
+    var(--slider-fill) var(--slider-value),
+    var(--slider-track) var(--slider-value),
+    var(--slider-track) 100%
+  );
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--slider-fill);
+  margin-top: -6px;
+  transition: transform 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+input[type="range"]::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--slider-track);
+}
+
+input[type="range"]::-moz-range-progress {
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--slider-fill);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--slider-fill);
+  border: none;
+  transition: transform 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Visible focus indicators for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.dark :focus-visible {
+  outline-color: #2DD4A8;
+}
+
+/* Range inputs get a custom focus style */
+input[type="range"]:focus-visible {
+  outline-offset: 4px;
+}
+
+/* Skip to content link — hidden until focused */
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  top: 4px;
+  z-index: 100;
+  padding: 8px 16px;
+  background: var(--color-primary);
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-to-content:focus {
+  left: 16px;
+}
+
+/* Hero illustration animations */
+@keyframes hero-wave-draw {
+  from { stroke-dashoffset: 800; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes hero-rain-fall {
+  0% {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.5;
+  }
+  90% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(180px);
+    opacity: 0;
+  }
+}
+
+@keyframes hero-pulse {
+  0% {
+    r: 8;
+    opacity: 0.6;
+  }
+  100% {
+    r: 40;
+    opacity: 0;
+  }
+}
+
+@keyframes hero-glow {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+@keyframes hero-wave-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(3px); }
+}
+
+.animate-hero-wave {
+  animation: hero-wave-draw 2s ease-out 0.3s forwards;
+}
+
+.animate-hero-wave-2 {
+  animation: hero-wave-float 4s ease-in-out infinite;
+}
+
+.animate-hero-rain {
+  animation: hero-rain-fall 2s ease-in infinite;
+}
+
+.animate-hero-pulse-1 {
+  animation: hero-pulse 3s ease-out infinite;
+}
+
+.animate-hero-pulse-2 {
+  animation: hero-pulse 3s ease-out 1s infinite;
+}
+
+.animate-hero-pulse-3 {
+  animation: hero-pulse 3s ease-out 2s infinite;
+}
+
+.animate-hero-glow {
+  animation: hero-glow 2s ease-in-out infinite;
+}
+
+/* Sound tile equalizer bars — dancing animation for active sounds */
+@keyframes equalizer-bar-1 {
+  0%, 100% { height: 30%; }
+  25% { height: 80%; }
+  50% { height: 50%; }
+  75% { height: 95%; }
+}
+
+@keyframes equalizer-bar-2 {
+  0%, 100% { height: 60%; }
+  20% { height: 40%; }
+  40% { height: 90%; }
+  60% { height: 30%; }
+  80% { height: 70%; }
+}
+
+@keyframes equalizer-bar-3 {
+  0%, 100% { height: 45%; }
+  30% { height: 85%; }
+  60% { height: 25%; }
+  90% { height: 75%; }
+}
+
+.animate-eq-bar-1 {
+  animation: equalizer-bar-1 1.2s ease-in-out infinite;
+}
+
+.animate-eq-bar-2 {
+  animation: equalizer-bar-2 1.5s ease-in-out infinite;
+}
+
+.animate-eq-bar-3 {
+  animation: equalizer-bar-3 1.3s ease-in-out infinite;
+}
+
+/* Loading skeleton shimmer animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--color-border) 25%,
+    var(--color-surface-hover) 50%,
+    var(--color-border) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s ease-in-out infinite;
+}
+
+:is(.dark) .animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    #28282F 25%,
+    #32323A 50%,
+    #28282F 75%
+  );
+  background-size: 200% 100%;
+}
+
+/* Respect prefers-reduced-motion for CSS transitions */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
